@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>GELCHO DEV — Website + Hosting + Domain, Mulai Rp 50rb</title>
+<meta name="description" content="Order template website, sudah termasuk hosting + domain. Pengerjaan 1-3 hari, revisi gratis. Mulai Rp 50rb.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GELCHO DEV">
+<meta property="og:title" content="GELCHO DEV — Website + Hosting + Domain, Mulai Rp 50rb">
+<meta property="og:description" content="Order sekali, langsung beres. Sudah termasuk hosting + domain. Pengerjaan 1-3 hari, revisi gratis sampai sesuai.">
+<meta property="og:image" content="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://gelchodev.vercel.app">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Plus Jakarta Sans',sans-serif}
+  html,body{overflow-x:hidden !important;max-width:100vw;width:100%;position:relative}
+  body{background:#f6f9ff;color:#0f172a;overflow-x:hidden}
+  a{text-decoration:none}
+  html{scroll-behavior:smooth}
+  header{max-width:1180px;margin:auto;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);z-index:99;border-bottom:1px solid #e2e8f0}
+  .logo{display:flex;align-items:center;gap:9px;min-width:0}
+  .logo-img{width:42px;height:42px;border-radius:11px;object-fit:cover;display:block;background:#fff;border:1px solid #e2e8f0;flex-shrink:0}
+  .logo-text{line-height:1;white-space:nowrap}
+  .logo-text b{font-size:19px;letter-spacing:-.5px}
+  .logo-text b span{color:#2563eb}
+  .logo-text small{font-size:9px;letter-spacing:2px;color:#94a3b8;font-weight:800}
+  .hamburger{width:42px;height:42px;background:#0f172a;border:0;border-radius:11px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;flex-shrink:0}
+  .hamburger span{display:block;width:19px;height:2.5px;background:#fff;border-radius:100px;transition:.2s}
+  .hamburger.active span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+  .hamburger.active span:nth-child(2){opacity:0}
+  .hamburger.active span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+  .menu{position:fixed;top:72px;right:16px;width:270px;max-width:calc(100vw - 32px);background:#fff;border:1px solid #e2e8f0;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.15);padding:10px;z-index:100;display:none}
+  .menu.show{display:block}
+  .menu a,.menu button.menu-item{display:flex;align-items:center;gap:11px;padding:13px 12px;border-radius:12px;color:#0f172a;font-weight:700;font-size:14px;width:100%;background:none;border:0;cursor:pointer;text-align:left;font-family:inherit}
+  .menu a:hover,.menu button.menu-item:hover{background:#eff6ff}
+  .menu a small,.menu button.menu-item small{display:block;color:#94a3b8;font-weight:600;font-size:11px}
+  .menu .tg{background:#229ED9;color:#fff;margin-top:6px}
+  .menu .tg small{color:#dbeafe}
+  .menu .badge{background:#ef4444;color:#fff;font-size:10px;padding:2px 7px;border-radius:100px;margin-left:auto;font-weight:800}
+  .hero{max-width:1180px;margin:auto;padding:28px 16px 10px;overflow:hidden}
+  .pill{background:#dbeafe;color:#1d4ed8;padding:7px 12px;border-radius:100px;font-size:11px;font-weight:800;display:inline-flex;align-items:center;gap:6px;max-width:100%}
+  .hero h1{font-size:38px;line-height:1.05;letter-spacing:-1.5px;margin:14px 0;word-wrap:break-word}
+  .hero h1 span{color:#2563eb}
+  .hero p{color:#64748b;line-height:1.7;font-size:14px}
+  .include-box{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+  .include-box div{background:#fff;border:1px solid #dbeafe;border-radius:11px;padding:9px 11px;display:flex;align-items:center;gap:7px;font-size:11px;font-weight:800;color:#1e40af}
+  .search{margin-top:16px;background:#fff;border:1px solid #e2e8f0;border-radius:100px;padding:5px 5px 5px 16px;display:flex;align-items:center;gap:8px}
+  .search input{border:0;outline:0;flex:1;font-size:13px;font-weight:600;min-width:0}
+  .search button{background:#2563eb;color:#fff;border:0;padding:11px 16px;border-radius:100px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:5px;font-size:13px;flex-shrink:0}
+  .trust{margin-top:14px;display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:#475569;font-weight:600}
+  .section{max-width:1180px;margin:auto;padding:36px 16px;overflow:hidden}
+  .label{color:#2563eb;font-size:11px;letter-spacing:3px;font-weight:900}
+  .section h2{font-size:26px;letter-spacing:-1px;margin:8px 0 6px;word-wrap:break-word}
+  .section p{color:#64748b;font-size:13px}
+  .filter{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}
+  .filter a{padding:8px 13px;border-radius:100px;font-size:12px;font-weight:700;background:#fff;border:1px solid #e2e8f0;color:#334155}
+  .filter a.active{background:#0f172a;color:#fff;border-color:#0f172a}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  .tpl{background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden;transition:transform .3s, box-shadow .3s;will-change:transform;min-width:0}
+  .tpl:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(0,0,0,.10)}
+  .thumb{position:relative;height:130px;overflow:hidden;cursor:pointer}
+  .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .6s}
+  .tpl:hover .thumb img{transform:scale(1.06)}
+  .tag{position:absolute;top:8px;left:8px;background:#fff;padding:4px 8px;border-radius:100px;font-size:9px;font-weight:800}
+  .tag.hot{background:#ef4444;color:#fff}
+  .tag.new{background:#22c55e;color:#fff}
+  .rating{position:absolute;bottom:8px;left:8px;background:rgba(0,0,0,.7);color:#fff;padding:4px 7px;border-radius:100px;font-size:10px;font-weight:700;display:flex;align-items:center;gap:3px}
+  .tpl-body{padding:12px;min-width:0}
+  .tpl-body h3{font-size:13px;line-height:1.3;min-height:34px;word-wrap:break-word}
+  .tpl-body p{font-size:10px;color:#94a3b8;margin:5px 0 8px;line-height:1.4}
+  /* HARGA - UDAH DIPERBAIKI, GAK ADA CORET LAGI */
+  .harga{font-size:15px;font-weight:900;color:#2563eb;white-space:nowrap;display:flex;align-items:baseline;gap:4px}
+  .harga .mulai{font-size:10px;font-weight:700;color:#94a3b8;letter-spacing:.3px}
+  .terjual{font-size:10px;color:#64748b;font-weight:600;white-space:nowrap;display:flex;align-items:center;gap:3px}
+  .terjual i{width:5px;height:5px;background:#22c55e;border-radius:50%;display:inline-block}
+  .btn-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+  .btn-demo{border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a;text-align:center;padding:9px 4px;border-radius:100px;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;cursor:pointer}
+  .btn-order{background:#229ED9;color:#fff;text-align:center;padding:9px 4px;border-radius:100px;font-weight:800;font-size:11px;display:flex;align-items:center;justify-content:center;gap:4px;cursor:pointer;border:0;min-width:0}
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  .why div{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px;min-width:0}
+  .why .ic{width:38px;height:38px;background:#eff6ff;border-radius:11px;display:flex;align-items:center;justify-content:center;color:#2563eb;margin-bottom:10px}
+  .why b{font-size:13px}
+  .why p{font-size:12px;line-height:1.6;margin-top:4px}
+  .custom-box{background:linear-gradient(135deg,#2563eb,#1d4ed8);border-radius:20px;padding:22px;color:#fff;margin-top:18px;overflow:hidden}
+  .custom-box h3{font-size:18px}
+  .custom-box p{color:#dbeafe;font-size:12px;margin-top:6px;line-height:1.6}
+  .custom-box a{background:#fff;color:#2563eb;padding:12px 18px;border-radius:100px;font-weight:900;font-size:12px;display:inline-flex;align-items:center;gap:7px;margin-top:14px}
+  .faq{margin-top:18px;display:flex;flex-direction:column;gap:10px}
+  .faq-item{background:#fff;border:1px solid #e2e8f0;border-radius:16px;overflow:hidden}
+  .faq-q{width:100%;background:none;border:0;padding:16px;display:flex;justify-content:space-between;align-items:center;gap:12px;cursor:pointer;text-align:left;font-family:inherit}
+  .faq-q b{font-size:13px;line-height:1.4}
+  .faq-q .plus{width:28px;height:28px;min-width:28px;background:#eff6ff;color:#2563eb;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:900;transition:.25s}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);background:#2563eb;color:#fff}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .faq-a p{padding:0 16px 16px;font-size:12px;line-height:1.7;color:#64748b}
+  .faq-a p b{color:#0f172a}
+  .contact-wrap{background:#0f172a;border-radius:24px;padding:24px;color:#fff;overflow:hidden;position:relative}
+  .contact-wrap::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;background:radial-gradient(circle,rgba(37,99,235,.5),transparent 70%);border-radius:50%}
+  .contact-top{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;position:relative;z-index:2}
+  .contact-top .label{color:#60a5fa}
+  .contact-top h2{font-size:28px;line-height:1.15;letter-spacing:-1px;color:#fff}
+  .contact-top p{color:#94a3b8;font-size:13px;line-height:1.7;margin-top:8px}
+  .contact-points{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+  .contact-points div{display:flex;gap:10px;align-items:center;font-size:13px;font-weight:600}
+  .contact-points .ic{width:32px;height:32px;min-width:32px;background:rgba(255,255,255,.1);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .contact-card{background:#fff;color:#0f172a;border-radius:18px;padding:18px;min-width:0}
+  .contact-card .head{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:1px solid #eef2f7}
+  .avatar{width:48px;height:48px;border-radius:14px;overflow:hidden;position:relative;flex-shrink:0;border:1px solid #e2e8f0;background:#fff}
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .dot{position:absolute;right:-2px;bottom:-2px;width:12px;height:12px;background:#22c55e;border:2px solid #fff;border-radius:50%;z-index:2}
+  .avatar-wrap{position:relative;flex-shrink:0}
+  .contact-card .head b{font-size:15px}
+  .contact-card .head small{color:#22c55e;font-size:11px;font-weight:800}
+  .contact-card .head span{font-size:11px;color:#94a3b8}
+  .contact-rows{margin-top:12px;display:flex;flex-direction:column;gap:10px}
+  .contact-rows div{display:flex;justify-content:space-between;align-items:center;background:#f8fafc;border-radius:12px;padding:11px 12px;font-size:12px;gap:8px}
+  .contact-rows div b{font-size:12px;white-space:nowrap}
+  .contact-rows div span{color:#64748b;font-size:11px;font-weight:600}
+  .btn-tg-big{display:flex;align-items:center;justify-content:center;gap:8px;background:#229ED9;color:#fff;padding:14px;border-radius:100px;font-weight:900;font-size:13px;margin-top:14px;cursor:pointer;border:0;width:100%}
+  .note{text-align:center;font-size:11px;color:#94a3b8;margin-top:10px}
+  .steps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:18px;position:relative;z-index:2}
+  .steps div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;min-width:0}
+  .steps b{font-size:13px}
+  .steps p{font-size:11px;color:#cbd5e1;margin-top:4px;line-height:1.5}
+  .steps span{font-size:11px;color:#60a5fa;font-weight:900}
+  footer{background:#fff;border-top:1px solid #e2e8f0;padding-bottom:20px;overflow:hidden}
+  .footer-in{max-width:1180px;margin:auto;padding:28px 16px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+  .footer-in h4{font-size:13px;margin-bottom:10px}
+  .footer-in p,.footer-in a{font-size:12px;color:#64748b;line-height:1.8;display:block;word-wrap:break-word}
+  .footer-in a{margin-bottom:4px}
+  .footer-bottom{max-width:1180px;margin:auto;padding:14px 16px;border-top:1px solid #f1f5f9;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:11px;color:#94a3b8}
+  .footer-bottom b{color:#0f172a}
+  .popup-bg{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:999;display:none;align-items:flex-start;justify-content:center;padding:16px;overflow-y:auto;overflow-x:hidden}
+  .popup-bg.show{display:flex}
+  .popup{width:100%;max-width:420px;background:#fff;border-radius:18px;overflow:hidden;margin:auto}
+  .popup-head{padding:13px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e2e8f0;position:sticky;top:0;background:#fff;z-index:2;gap:10px}
+  .popup-head b{font-size:14px}
+  .popup-head small{display:block;color:#94a3b8;font-size:11px;font-weight:600}
+  .popup-close{width:32px;height:32px;border-radius:100px;border:0;background:#0f172a;color:#fff;font-size:16px;cursor:pointer;flex-shrink:0}
+  .popup-scroll{max-height:75vh;overflow-y:auto;overflow-x:hidden}
+  .popup-scroll img{width:100%;display:block}
+  .popup-hint{text-align:center;padding:10px;font-size:11px;color:#94a3b8;font-weight:700;background:#f8fafc}
+  .popup-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}
+  .popup-btns a{text-align:center;padding:12px;border-radius:100px;font-weight:800;font-size:13px}
+  .popup-btns .demo{border:1px solid #e2e8f0;background:#f8fafc;color:#0f172a}
+  .popup-btns .order{background:#229ED9;color:#fff}
+  .order-bg{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:1000;display:none;align-items:flex-start;justify-content:center;padding:14px;overflow-y:auto;overflow-x:hidden}
+  .order-bg.show{display:flex}
+  .order-page{width:100%;max-width:480px;background:#fff;border-radius:22px;overflow:hidden;margin:auto}
+  .order-head{background:#0f172a;color:#fff;padding:18px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .order-head b{font-size:18px;line-height:1.2}
+  .order-head small{display:block;color:#94a3b8;font-size:11px;margin-top:4px;line-height:1.5}
+  .order-head .pill2{background:#2563eb;color:#fff;padding:5px 9px;border-radius:100px;font-size:10px;font-weight:800;display:inline-block;margin-bottom:8px}
+  .order-body{padding:18px}
+  .order-body label{font-size:12px;font-weight:800;display:block;margin:12px 0 6px}
+  .order-body label span{color:#ef4444}
+  .order-body input,.order-body select,.order-body textarea{width:100%;border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;font-size:13px;outline:0;font-family:inherit;background:#f8fafc;max-width:100%}
+  .order-body input:focus,.order-body select:focus,.order-body textarea:focus{background:#fff;border-color:#2563eb}
+  .order-body textarea{resize:vertical;min-height:70px}
+  .order-summary{background:#eff6ff;border:1px solid #dbeafe;border-radius:14px;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .order-summary b{font-size:13px}
+  .order-summary span{font-size:11px;color:#64748b}
+  .order-summary strong{color:#2563eb;font-size:16px;white-space:nowrap}
+  .agree{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-top:14px}
+  .agree input{width:18px;height:18px;min-width:18px;margin-top:2px;accent-color:#2563eb}
+  .agree p{font-size:11px;color:#64748b;line-height:1.6}
+  .agree p b{color:#0f172a}
+  .btn-daftar{width:100%;background:#2563eb;color:#fff;border:0;padding:14px;border-radius:100px;font-weight:900;font-size:14px;margin-top:14px;cursor:pointer}
+  .btn-daftar:disabled{background:#cbd5e1;cursor:not-allowed}
+  .btn-back{width:100%;background:#fff;border:1px solid #e2e8f0;color:#0f172a;padding:12px;border-radius:100px;font-weight:800;font-size:13px;margin-top:8px;cursor:pointer}
+  .success-bg{position:fixed;inset:0;background:rgba(0,0,0,.8);z-index:1100;display:none;align-items:center;justify-content:center;padding:16px;overflow-x:hidden}
+  .success-bg.show{display:flex}
+  .success-card{width:100%;max-width:400px;background:#fff;border-radius:22px;padding:26px 20px;text-align:center}
+  .success-icon{width:72px;height:72px;background:#dcfce7;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+  .success-card h3{font-size:19px;line-height:1.3}
+  .success-card p{font-size:12px;color:#64748b;line-height:1.7;margin:8px 0 4px}
+  .success-id{background:#f8fafc;border:1px dashed #cbd5e1;border-radius:12px;padding:10px;font-size:12px;margin:12px 0;word-wrap:break-word}
+  .success-id b{color:#2563eb}
+  .btn-share-tg{display:flex;align-items:center;justify-content:center;gap:8px;background:#229ED9;color:#fff;padding:14px;border-radius:100px;font-weight:900;font-size:13px;width:100%;border:0;cursor:pointer}
+  .btn-tutup{width:100%;background:#fff;border:1px solid #e2e8f0;color:#0f172a;padding:12px;border-radius:100px;font-weight:800;font-size:13px;margin-top:8px;cursor:pointer}
+  .success-note{font-size:11px;color:#94a3b8;margin-top:10px;line-height:1.6}
+  .reveal{opacity:0;transform:translateY(35px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1)}
+  .reveal.show{opacity:1;transform:translateY(0)}
+  .reveal-left{opacity:0;transform:translateY(35px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1)}
+  .reveal-left.show{opacity:1;transform:translateY(0)}
+  .reveal-right{opacity:0;transform:translateY(35px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1)}
+  .reveal-right.show{opacity:1;transform:translateY(0)}
+  .reveal-zoom{opacity:0;transform:scale(.96) translateY(25px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1)}
+  .reveal-zoom.show{opacity:1;transform:scale(1) translateY(0)}
+  .delay-1{transition-delay:.08s}
+  .ai-btn{position:fixed;right:16px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:600;width:60px;height:60px;background:linear-gradient(135deg,#2563eb,#7c3aed);border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(37,99,235,.5), 0 4px 10px rgba(0,0,0,.15);cursor:pointer;border:2.5px solid #fff;transform:scale(0);transition:transform .3s cubic-bezier(.2,.9,.3,1.4)}
+  .ai-btn.show{transform:scale(1)}
+  .ai-btn .dot2{position:absolute;top:2px;right:2px;width:14px;height:14px;background:#22c55e;border:2.5px solid #fff;border-radius:50%}
+  .ai-bubble{position:fixed;right:16px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:599;background:#0f172a;color:#fff;padding:11px 13px;border-radius:16px 16px 5px 16px;font-size:11px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:translateY(10px);opacity:0;pointer-events:none;transition:.3s;max-width:240px;line-height:1.5}
+  .ai-bubble.show{transform:translateY(0);opacity:1}
+  .ai-chat{position:fixed;right:12px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:601;width:calc(100vw - 24px);max-width:370px;height:520px;max-height:calc(100vh - 130px);background:#fff;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden;border:1px solid #e2e8f0}
+  .ai-chat.show{display:flex}
+  .ai-head{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:14px;display:flex;gap:11px;align-items:center}
+  .ai-head .ai-ava{width:42px;height:42px;background:#fff;border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:relative}
+  .ai-head b{font-size:14px}
+  .ai-head small{display:block;font-size:11px;color:#dbeafe}
+  .ai-head .x{margin-left:auto;width:30px;height:30px;border-radius:50%;border:0;background:rgba(255,255,255,.2);color:#fff;cursor:pointer;font-size:14px;flex-shrink:0}
+  .ai-body{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#f8fafc;overflow-x:hidden}
+  .msg{max-width:85%;padding:10px 12px;border-radius:16px;font-size:13px;line-height:1.6;word-wrap:break-word}
+  .msg.ai{background:#fff;border:1px solid #e2e8f0;border-radius:16px 16px 16px 4px;align-self:flex-start}
+  .msg.user{background:#2563eb;color:#fff;border-radius:16px 16px 4px 16px;align-self:flex-end}
+  .msg small{display:block;font-size:10px;opacity:.6;margin-top:4px}
+  .ai-quick{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px;background:#fff;border-top:1px solid #eef2f7}
+  .ai-quick button{background:#eff6ff;border:1px solid #dbeafe;color:#1d4ed8;padding:7px 10px;border-radius:100px;font-size:11px;font-weight:800;cursor:pointer}
+  .ai-input{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid #eef2f7;align-items:center}
+  .ai-input input{flex:1;border:1px solid #e2e8f0;border-radius:100px;padding:11px 14px;font-size:13px;outline:0;background:#f8fafc;min-width:0}
+  .ai-input button{width:42px;height:42px;border-radius:50%;border:0;background:#2563eb;color:#fff;font-size:17px;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center}
+  .ai-limit{font-size:10px;color:#94a3b8;text-align:center;padding:6px;background:#fff;border-top:1px solid #f1f5f9}
+  .history-bg{position:fixed;inset:0;background:#f6f9ff;z-index:1200;display:none;overflow-y:auto;overflow-x:hidden}
+  .history-bg.show{display:block}
+  .history-top{max-width:520px;margin:auto;padding:14px 16px;display:flex;align-items:center;gap:12px;position:sticky;top:0;background:rgba(246,249,255,.95);backdrop-filter:blur(10px);z-index:2;border-bottom:1px solid #e2e8f0}
+  .history-top button{width:38px;height:38px;border-radius:11px;border:0;background:#0f172a;color:#fff;font-size:16px;cursor:pointer;flex-shrink:0}
+  .history-top b{font-size:17px;line-height:1.2}
+  .history-top small{font-size:11px;color:#94a3b8}
+  .history-wrap{max-width:520px;margin:auto;padding:16px}
+  .history-total{background:#0f172a;color:#fff;border-radius:18px;padding:16px;display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .history-total b{font-size:22px}
+  .history-total span{font-size:11px;color:#94a3b8}
+  .history-total .ic{width:44px;height:44px;background:rgba(255,255,255,.12);border-radius:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .history-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:14px;margin-bottom:12px;overflow:hidden}
+  .history-card .h-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .history-card .h-top b{font-size:14px;line-height:1.4;word-wrap:break-word}
+  .history-card .h-top small{font-size:11px;color:#94a3b8}
+  .history-card .h-price{background:#eff6ff;color:#1d4ed8;font-size:12px;font-weight:900;padding:6px 10px;border-radius:100px;white-space:nowrap;flex-shrink:0}
+  .history-card .h-detail{margin-top:10px;background:#f8fafc;border-radius:12px;padding:11px;font-size:12px;line-height:1.8;color:#475569;word-wrap:break-word}
+  .history-card .h-detail b{color:#0f172a}
+  .history-card .h-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+  .history-card .h-actions button{padding:10px;border-radius:100px;font-size:12px;font-weight:800;cursor:pointer;border:0}
+  .history-card .h-actions .wa{background:#229ED9;color:#fff}
+  .history-card .h-actions .del{background:#fff;border:1px solid #e2e8f0;color:#64748b}
+  .history-empty{text-align:center;background:#fff;border:1px dashed #cbd5e1;border-radius:18px;padding:30px 16px}
+  .history-empty p{font-size:13px;line-height:1.7}
+  .demo-bg{position:fixed;inset:0;background:#fff;z-index:1300;display:none;flex-direction:column;overflow:hidden}
+  .demo-bg.show{display:flex}
+  .demo-bar{background:#0f172a;color:#fff;padding:10px 12px;display:flex;align-items:center;gap:10px;flex-shrink:0;justify-content:space-between}
+  .demo-bar button{border:0;background:#fff;color:#0f172a;padding:9px 14px;border-radius:100px;font-weight:800;font-size:12px;cursor:pointer;flex-shrink:0}
+  .demo-bar .order-btn{background:#229ED9;color:#fff}
+  .demo-frame{flex:1;border:0;width:100%;background:#fff}
+  .demo-notice{background:#fef3c7;color:#92400e;text-align:center;font-size:11px;font-weight:700;padding:7px}
+  @media(min-width:850px){
+    .hero h1{font-size:52px}
+    .hero p{font-size:16px}
+    .section h2{font-size:32px}
+    .grid{gap:20px}
+    .thumb{height:210px}
+    .tpl-body{padding:18px}
+    .tpl-body h3{font-size:18px;min-height:auto}
+    .tpl-body p{font-size:12px}
+    .harga{font-size:20px}
+    .btn-demo,.btn-order{padding:12px;font-size:13px}
+    .tag{font-size:11px;padding:6px 10px}
+    .popup{max-width:480px}
+  }
+  @media(max-width:700px){
+    .contact-top{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .footer-in{grid-template-columns:1fr}
+    .ai-chat{height:540px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="#" class="logo">
+    <img class="logo-img" src="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp" alt="GELCHO DEV Logo">
+    <div class="logo-text"><b>GELCHO <span>DEV</span></b><br><small>JASA WEBSITE</small></div>
+  </a>
+  <button class="hamburger" onclick="document.getElementById('menu').classList.toggle('show');this.classList.toggle('active')">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="menu" id="menu">
+  <a href="#template" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><div>Template<small>Lihat semua katalog template</small></div></a>
+  <a href="#kenapa" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg><div>Kenapa Kami<small>Hosting + Domain termasuk</small></div></a>
+  <a href="#faq" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4.5M12 17h.01"/></svg><div>FAQ<small>Pertanyaan yang sering ditanya</small></div></a>
+  <a href="#custom" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg><div>Custom Sendiri<small>Request desain dari nol</small></div></a>
+  <button class="menu-item" onclick="bukaRiwayat()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14h6M9 18h6"/></svg><div>Riwayat Pembelian<small>Lihat website yang pernah dibeli</small></div><span class="badge" id="riwayatBadge" style="display:none">0</span></button>
+  <a class="tg" href="https://t.me/gelchodev" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M9.04 15.314l-.38 5.32c.55 0 .79-.24 1.08-.53l2.6-2.49 5.39 3.94c.99.54 1.7.26 1.97-.92L23.9 3.7c.2-.95-.34-1.32-1.03-1.08L2.1 10.3c-.98.38-.97 1.33.18 1.56l5.3 1.66 12.3-7.7c.58-.36 1.1-.16.67.22l-11.53 9.37z"/></svg><div>Chat Telegram<small>Order & tanya-tanya</small></div></a>
+</div>
+
+<div class="hero">
+  <span class="pill reveal show"><svg width="13" height="13" viewBox="0 0 24 24" fill="#2563eb"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> SUDAH TERMASUK HOSTING + DOMAIN • TINGGAL PAKAI</span>
+  <h1 class="reveal show">Jasa Pembuatan Website.<br><span>Sudah Termasuk</span><br>Hosting + Domain.</h1>
+  <p class="reveal show">Order sekali, langsung beres semua. Gak perlu beli hosting sendiri, gak perlu beli domain sendiri. Semua sudah saya urus, website langsung online & bisa di-share.</p>
+  <div class="include-box reveal show">
+    <div><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 9l-8-5-8 5v6l8 5 8-5V9z"/><path d="M12 22V12"/></svg> WEBSITE JADI</div>
+    <div><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="7" rx="2"/><rect x="2" y="13" width="20" height="7" rx="2"/></svg> HOSTING TERMASUK</div>
+    <div><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18"/></svg> DOMAIN TERMASUK</div>
+  </div>
+  <div class="search reveal show"><input placeholder="Cari: toko online, undangan, bisnis..."><button><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg> Cari</button></div>
+  <div class="trust reveal show"><div>✓ Pengerjaan 1-3 Hari</div><div>✓ Revisi Gratis</div><div>✓ 4.9/5 Review</div></div>
+</div>
+
+<div class="section" id="template">
+  <span class="label reveal">KATALOG TEMPLATE</span>
+  <h2 class="reveal">Template Paling Laris</h2>
+  <p class="reveal">Semua harga sudah termasuk hosting + domain. Klik gambar untuk lihat full-nya.</p>
+  <div class="filter reveal"><a href="#template" class="active">Semua</a><a href="#template">Bisnis</a><a href="#template">Toko</a><a href="#template">Undangan</a><a href="#template">Komunitas</a></div>
+
+  <div class="grid">
+    <div class="tpl reveal">
+      <div class="thumb" onclick="bukaPopup('toko-online')"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80"><span class="tag hot">BEST SELLER</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 4.9</span></div>
+      <div class="tpl-body"><h3>Toko Online — Shopee Style</h3><p>Katalog + Checkout Telegram • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 100rb</div><span class="terjual"><i></i>18 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('toko-online')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('Toko Online — Shopee Style','Rp 100rb')">Order</button></div></div>
+    </div>
+    <div class="tpl reveal delay-1">
+      <div class="thumb" onclick="bukaPopup('bisnis-pro')"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800"><span class="tag">BISNIS</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 5.0</span></div>
+      <div class="tpl-body"><h3>Business Pro — Biru Putih</h3><p>Company Profile + Harga • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 100rb</div><span class="terjual"><i></i>15 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('bisnis-pro')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('Business Pro — Biru Putih','Rp 100rb')">Order</button></div></div>
+    </div>
+    <div class="tpl reveal">
+      <div class="thumb" onclick="bukaPopup('undangan-nikah')"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800"><span class="tag new">BARU</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 4.8</span></div>
+      <div class="tpl-body"><h3>Undangan Nikah Elegan</h3><p>Countdown + RSVP + Galeri • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 75rb</div><span class="terjual"><i></i>12 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('undangan-nikah')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('Undangan Nikah Elegan','Rp 75rb')">Order</button></div></div>
+    </div>
+    <div class="tpl reveal delay-1">
+      <div class="thumb" onclick="bukaPopup('tongkrongan')"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduolthe-of.vercel.app?w=800"><span class="tag">KOMUNITAS</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 4.9</span></div>
+      <div class="tpl-body"><h3>Tongkrongan / Geng</h3><p>Profil Ketua + Jadwal • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 75rb</div><span class="terjual"><i></i>9 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('tongkrongan')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('Tongkrongan / Geng','Rp 75rb')">Order</button></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="kenapa">
+  <span class="label reveal">KENAPA GELCHO DEV?</span><h2 class="reveal">Kenapa Orang Pilih Kami?</h2>
+  <div class="why">
+    <div class="reveal-left"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div><b>Pengerjaan 1-3 Hari</b><p>Tergantung isi halaman web.</p></div>
+    <div class="reveal-right"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/></svg></div><b>Hosting + Domain Termasuk</b><p>Harga udah All In, gak ada biaya tambahan.</p></div>
+    <div class="reveal-left delay-1"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-2.64-6.36M21 3v6h-6"/></svg></div><b>Revisi Gratis</b><p>Sampai kamu bilang mantap.</p></div>
+    <div class="reveal-right delay-1"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg></div><b>Harga Pelajar, Kualitas Pro</b><p>Mulai 50rb, kualitas jutaan.</p></div>
+  </div>
+  <div class="custom-box reveal-zoom" id="custom">
+    <h3>Mau Custom Sendiri? Hubungi Langsung.</h3>
+    <p>Punya desain sendiri / mau beda total dari template? Chat Telegram, ceritain maumu, saya bikinin dari nol. Tetap termasuk hosting + domain.</p>
+    <a href="https://t.me/gelchodev" target="_blank">Hubungi Untuk Custom →</a>
+  </div>
+</div>
+
+<div class="section" id="faq" style="padding-top:0">
+  <span class="label reveal">FAQ • TANYA JAWAB</span>
+  <h2 class="reveal">Pertanyaan Yang Sering Ditanya</h2>
+  <p class="reveal">Klik pertanyaan di bawah untuk lihat jawabannya. Kalau masih bingung, tanya AI GELCHO aja.</p>
+  <div class="faq">
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)"><b>Apakah harga sudah termasuk hosting + domain?</b><span class="plus">+</span></button>
+      <div class="faq-a"><p>Iya, <b>100% sudah termasuk</b>. Harga yang kamu lihat di katalog itu harga final, udah All In. Kamu gak perlu beli hosting sendiri, gak perlu beli domain sendiri, gak ada biaya tambahan lagi. Tinggal terima beres, web langsung online.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)"><b>Berapa lama pengerjaannya?</b><span class="plus">+</span></button>
+      <div class="faq-a"><p><b>1-3 hari kerja</b> setelah pembayaran dikonfirmasi. Tergantung isi halaman web-nya. Kalau cuma ganti nama, foto, dan tulisan, biasanya 1 hari udah jadi. Kalau custom dari nol, bisa sampai 3 hari.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)"><b>Bagaimana cara ordernya?</b><span class="plus">+</span></button>
+      <div class="faq-a"><p>Gampang, 3 langkah aja:<br><b>1.</b> Pilih template → klik <b>Order</b><br><b>2.</b> Isi Form Pendaftaran (nama, nama web, domain yang kamu mau)<br><b>3.</b> Centang setuju → klik Daftar → klik Hubungi Telegram. Abis itu admin langsung konfirmasi pembayaran & kerjain web kamu.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)"><b>Metode pembayarannya apa aja?</b><span class="plus">+</span></button>
+      <div class="faq-a"><p>Bisa lewat <b>QRIS, DANA, dan Transfer Bank</b>. Pilih aja di form pendaftaran. Setelah bayar, kirim bukti ke admin di Telegram biar langsung dikonfirmasi dan dikerjain.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)"><b>Kalau gak suka / mau revisi, bisa?</b><span class="plus">+</span></button>
+      <div class="faq-a"><p>Bisa banget. Ada <b>Garansi Revisi Gratis</b> sampai kamu bilang mantap. Kalau ada tulisan, warna, foto, atau harga yang mau diganti, tinggal bilang aja ke admin, dibantu revisi sampai sesuai.</p></div>
+    </div>
+    <div class="faq-item reveal">
+      <button class="faq-q" onclick="toggleFaq(this)"><b>Bisa pakai domain sendiri / request custom?</b><span class="plus">+</span></button>
+      <div class="faq-a"><p>Bisa. Kalau kamu udah punya domain sendiri, tulis aja di form bagian domain. Kalau mau <b>custom total beda dari template</b>, tulis request kamu di bagian Catatan, atau pilih menu Custom. Tetap termasuk hosting + domain.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="hubungi">
+  <div class="contact-wrap reveal-zoom">
+    <div class="contact-top">
+      <div>
+        <span class="label">HUBUNGI KAMI • RESPON CEPAT</span>
+        <h2 style="margin-top:8px">Masih Bingung?<br>Tanya AI Dulu, Gratis.</h2>
+        <p>Tanya AI GELCHO dulu aja, dia jawab seputar website & cara beli di sini. Kalau udah yakin, baru isi form pendaftaran.</p>
+        <div class="contact-points">
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div> Online Setiap Hari • 09.00 - 21.00 WIB</div>
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div> AI Jawab Langsung • Tanpa Nunggu</div>
+          <div><div class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#60a5fa" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg></div> Garansi Revisi Sampai Sesuai</div>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="head">
+          <div class="avatar-wrap"><div class="avatar"><img src="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp" alt="GELCHO DEV"></div><span class="dot"></span></div>
+          <div><b>GELCHO DEV</b><br><small>● Online Sekarang</small><br><span>Admin • Jasa Website</span></div>
+          <div style="margin-left:auto;text-align:right"><b style="color:#2563eb">4.9/5</b><br><span>54 Ulasan</span></div>
+        </div>
+        <div class="contact-rows">
+          <div><span>Telegram</span><b>@gelchodev</b></div>
+          <div><span>Pengerjaan</span><b>1 - 3 Hari Kerja</b></div>
+          <div><span>Pembayaran</span><b>QRIS • DANA • Transfer</b></div>
+        </div>
+        <button class="btn-tg-big" onclick="bukaOrder('Tanya / Custom','-')">Daftar & Beli Website →</button>
+        <div class="note">Isi form pendaftaran dulu, baru diteruskan ke Telegram. Data kamu aman.</div>
+      </div>
+    </div>
+    <div class="steps">
+      <div><span>01 • TANYA AI</span><br><b>Tanya AI GELCHO</b><p>Klik tombol AI mengambang, tanya harga, template, cara beli.</p></div>
+      <div><span>02 • DAFTAR</span><br><b>Isi Pendaftaran</b><p>Isi nama, username, nama web & domain yang kamu mau.</p></div>
+      <div><span>03 • JADI</span><br><b>Web Online 1-3 Hari</b><p>Konfirmasi di Telegram, saya kerjain, revisi, kirim link web kamu.</p></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-in reveal">
+    <div>
+      <div style="display:flex;align-items:center;gap:9px"><img src="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp" style="width:36px;height:36px;border-radius:10px;object-fit:cover;border:1px solid #e2e8f0" alt="GELCHO DEV"><b style="font-size:16px">GELCHO <span style="color:#2563eb">DEV</span></b></div>
+      <p style="margin-top:10px">Jasa pembuatan website template & custom. Sudah termasuk hosting + domain, pengerjaan 1-3 hari, garansi revisi.</p>
+      <p style="margin-top:8px"><b style="color:#0f172a">© 2026 GELCHO DEV</b> • All Rights Reserved</p>
+    </div>
+    <div>
+      <h4>Menu</h4>
+      <a href="#template">Katalog Template</a>
+      <a href="#kenapa">Kenapa Kami</a>
+      <a href="#faq">FAQ</a>
+      <a href="#custom">Custom Website</a>
+      <a href="#hubungi">Hubungi Kami</a>
+      <a href="#" onclick="bukaRiwayat();return false;">Riwayat Pembelian</a>
+    </div>
+    <div>
+      <h4>Layanan</h4>
+      <p>Toko Online • Company Profile</p>
+      <p>Undangan Online • Komunitas</p>
+      <p>Portofolio • Custom Website</p>
+      <p style="margin-top:8px;color:#2563eb;font-weight:800">Harga Mulai Rp 50rb • All In</p>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>Website + Hosting + Domain • Pengerjaan 1-3 Hari</span><span>Dibuat oleh <b>GELCHO DEV</b></span></div>
+</footer>
+
+<div class="popup-bg" id="popupBg" onclick="if(event.target===this) tutupPopup()">
+  <div class="popup">
+    <div class="popup-head">
+      <div><b id="popupJudul">Judul Template</b><small id="popupHarga">Rp 100rb • Termasuk Hosting + Domain • Gulir ke bawah untuk lihat full</small></div>
+      <button class="popup-close" onclick="tutupPopup()">✕</button>
+    </div>
+    <div class="popup-scroll"><img id="popupImg" src="" alt="Preview Website"></div>
+    <div class="popup-hint">↑ Gulir gambar ke bawah untuk lihat full web-nya ↑</div>
+    <div class="popup-btns"><button class="demo" id="popupDemo" onclick="" style="border:1px solid #e2e8f0;background:#f8fafc;cursor:pointer">Lihat Demo Asli</button><button class="order" id="popupOrder" onclick="" style="border:0;cursor:pointer">Order Template Ini</button></div>
+  </div>
+</div>
+
+<div class="order-bg" id="orderBg" onclick="if(event.target===this) tutupOrder()">
+  <div class="order-page">
+    <div class="order-head">
+      <div>
+        <span class="pill2">LANGKAH 1 • PENDAFTARAN</span>
+        <b>Form Pendaftaran<br>Beli Website</b>
+        <small>Isi dengan benar ya, data ini akan diteruskan ke admin via Telegram untuk konfirmasi & pembayaran.</small>
+      </div>
+      <button class="popup-close" onclick="tutupOrder()" style="background:rgba(255,255,255,.15)">✕</button>
+    </div>
+    <div class="order-body">
+      <div class="order-summary"><div><b id="orderTemplateNama">Toko Online — Shopee Style</b><br><span>Termasuk Hosting + Domain • 1-3 Hari</span></div><strong id="orderTemplateHarga">Rp 100rb</strong></div>
+      <label>Nama Lengkap <span>*</span></label>
+      <input id="fNama" placeholder="Contoh: Budi Santoso">
+      <label>Username Telegram / No. WhatsApp <span>*</span></label>
+      <input id="fKontak" placeholder="Contoh: @budi atau 0812xxxx">
+      <label>Nama Website Yang Mau Dibuat <span>*</span></label>
+      <input id="fNamaWeb" placeholder="Contoh: Toko Budi, Undangan Rani & Doni">
+      <label>Nama Domain Yang Diinginkan <span>*</span></label>
+      <input id="fDomain" placeholder="Contoh: tokobudi.com / biarkan admin pilihkan">
+      <label>Template Yang Dipilih</label>
+      <input id="fTemplate" readonly style="background:#eff6ff;font-weight:800;color:#1d4ed8">
+      <label>Metode Pembayaran <span>*</span></label>
+      <select id="fBayar"><option value="QRIS">QRIS</option><option value="DANA">DANA</option><option value="Transfer Bank">Transfer Bank</option></select>
+      <label>Catatan Tambahan (Opsional)</label>
+      <textarea id="fCatatan" placeholder="Contoh: warna biru, ganti foto produk, tulisan harga..."></textarea>
+      <label class="agree" style="margin:0;padding:0;background:transparent;border:0"><input type="checkbox" id="fSetuju" onchange="document.getElementById('btnDaftar').disabled = !this.checked"><p><b>Saya menyetujui semua syarat & ketentuan</b><br>Pengerjaan 1-3 hari setelah pembayaran dikonfirmasi. Revisi gratis sampai sesuai. Hosting + domain sudah termasuk di harga.</p></label>
+      <button class="btn-daftar" id="btnDaftar" disabled onclick="kirimPendaftaran()">Daftar & Lanjutkan →</button>
+      <button class="btn-back" onclick="tutupOrder()">Kembali</button>
+      <p style="text-align:center;font-size:11px;color:#94a3b8;margin-top:10px">Data kamu hanya diteruskan ke admin GELCHO DEV, tidak dibagikan ke siapapun.</p>
+    </div>
+  </div>
+</div>
+
+<div class="success-bg" id="successBg">
+  <div class="success-card">
+    <div class="success-icon"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></div>
+    <h3>Pendaftaran Beli Website Berhasil!</h3>
+    <p>Data kamu sudah tersimpan dan masuk ke Riwayat Pembelian. Silakan hubungi admin di Telegram untuk konfirmasi & pembayaran.</p>
+    <div class="success-id">ID Pesanan: <b id="orderId">GELCHO-1234</b><br><span id="successDetail" style="color:#64748b">Toko Online — Rp 100rb</span></div>
+    <button class="btn-share-tg" onclick="hubungiTelegram()">Hubungi Telegram <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M7 17L17 7M9 7h8v8"/></svg></button>
+    <button class="btn-tutup" onclick="tutupSukses()">Tutup</button>
+    <div class="success-note">Pesanan ini juga masuk ke Riwayat Pembelian di menu garis tiga.</div>
+  </div>
+</div>
+
+<div class="history-bg" id="historyBg">
+  <div class="history-top">
+    <button onclick="tutupRiwayat()">←</button>
+    <div><b>Riwayat Pembelian</b><br><small>Website yang pernah kamu beli di GELCHO DEV</small></div>
+    <div style="margin-left:auto"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14h6M9 18h6"/></svg></div>
+  </div>
+  <div class="history-wrap">
+    <div class="history-total">
+      <div><span>TOTAL PEMBELIAN KAMU</span><br><b id="statTotal">0 Website</b></div>
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+    </div>
+    <div id="historyList"></div>
+    <div style="text-align:center;margin-top:14px"><button onclick="tutupRiwayat();document.getElementById('template').scrollIntoView({behavior:'smooth'})" style="background:#2563eb;color:#fff;border:0;padding:12px 20px;border-radius:100px;font-weight:900;font-size:13px;cursor:pointer">+ Beli Website Lagi →</button><p style="font-size:11px;color:#94a3b8;margin-top:10px">Riwayat tersimpan di HP / browser ini. Kalau ganti HP, riwayat tidak ikut pindah.</p></div>
+  </div>
+</div>
+
+<div class="demo-bg" id="demoBg">
+  <div class="demo-bar">
+    <button onclick="tutupDemo()">← Kembali</button>
+    <button class="order-btn" id="demoOrderBtn" onclick="">Order Ini →</button>
+  </div>
+  <div class="demo-notice">Ini adalah DEMO • Kalau order, isinya diganti jadi nama & geng kamu • Dibuat oleh GELCHO DEV</div>
+  <iframe class="demo-frame" id="demoFrame" srcdoc=""></iframe>
+</div>
+
+<div class="ai-bubble" id="aiBubble"><span style="display:flex;gap:6px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V5M9 5h6"/><circle cx="9" cy="13" r="1.2" fill="#a78bfa"/><circle cx="15" cy="13" r="1.2" fill="#a78bfa"/><path d="M9 17h6"/></svg> Halo! Saya AI GELCHO</span><span style="font-weight:600;color:#cbd5e1">Tanya apa aja seputar website & cara beli di sini!</span></div>
+<button class="ai-btn" id="aiBtn" onclick="toggleAI()"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V5"/><path d="M9 5h6"/><path d="M8 5V3.5M16 5V3.5"/><circle cx="9" cy="13" r="1.3" fill="white" stroke="none"/><circle cx="15" cy="13" r="1.3" fill="white" stroke="none"/><path d="M9.5 16.5h5"/></svg><span class="dot2"></span></button>
+
+<div class="ai-chat" id="aiChat">
+  <div class="ai-head">
+    <div class="ai-ava"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V5"/><path d="M9 5h6"/><path d="M8 5V3.5M16 5V3.5"/><circle cx="9" cy="13" r="1.3" fill="#2563eb" stroke="none"/><circle cx="15" cy="13" r="1.3" fill="#2563eb" stroke="none"/><path d="M9.5 16.5h5"/></svg></div>
+    <div><b>AI GELCHO</b><small>● Online • Hanya jawab seputar website</small></div>
+    <button class="x" onclick="toggleAI()">✕</button>
+  </div>
+  <div class="ai-body" id="aiBody">
+    <div class="msg ai">Halo! Saya <b>AI GELCHO</b><br><br>Saya hanya bisa jawab <b>seputar website & beli website di GELCHO DEV</b> aja ya.<br><br>Coba tanya: harga, template, cara order, hosting, domain, pembayaran, revisi, atau custom.<small>AI GELCHO • GELCHO DEV</small></div>
+  </div>
+  <div class="ai-quick">
+    <button onclick="kirimCepat('Berapa harga website?')">Harga?</button>
+    <button onclick="kirimCepat('Cara order gimana?')">Cara Order?</button>
+    <button onclick="kirimCepat('Template apa aja?')">Template?</button>
+    <button onclick="kirimCepat('Apa itu hosting & domain?')">Hosting & Domain?</button>
+  </div>
+  <div class="ai-input"><input id="aiInput" placeholder="Tanya seputar website / beli website..." onkeypress="if(event.key==='Enter') kirimAI()"><button onclick="kirimAI()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button></div>
+  <div class="ai-limit">AI ini hanya menjawab seputar website & pembelian di GELCHO DEV. Di luar itu tidak dijawab.</div>
+</div>
+
+<script>
+var dataOrder = {};
+var DEMOS = {
+  'toko-online': {nama:'Toko Online — Shopee Style', harga:'Rp 100rb', img:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80', slug:'toko-online'},
+  'bisnis-pro': {nama:'Business Pro — Biru Putih', harga:'Rp 100rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800', slug:'bisnis-pro'},
+  'undangan-nikah': {nama:'Undangan Nikah Elegan', harga:'Rp 75rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800', slug:'undangan-nikah'},
+  'tongkrongan': {nama:'Tongkrongan / Geng', harga:'Rp 75rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduolthe-of.vercel.app?w=800', slug:'tongkrongan', external:'https://qiduolthe-of.vercel.app'}
+};
+function demoHTML(slug){
+  if(slug==='toko-online'){
+    return '<!DOCTYPE html><html><head><meta name=viewport content="width=device-width,initial-scale=1"><style>*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}body{background:#f5f5f5}header{background:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 1px 5px rgba(0,0,0,.08)}header b{color:#ee4d2d;font-size:18px}.search{background:#ee4d2d;padding:10px}.search input{width:100%;padding:10px;border-radius:6px;border:0}.hero{background:linear-gradient(135deg,#ee4d2d,#ff7a3d);color:#fff;padding:22px 14px}.hero h1{font-size:24px;line-height:1.2}.hero p{font-size:12px;margin-top:6px;opacity:.9}.grid{padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.card{background:#fff;border-radius:10px;overflow:hidden}.card img{width:100%;height:120px;object-fit:cover}.card div{padding:10px}.card b{font-size:12px}.card .pr{color:#ee4d2d;font-weight:800;margin-top:4px}.btn{display:block;background:#ee4d2d;color:#fff;text-align:center;padding:10px;border-radius:8px;margin-top:8px;font-weight:700;font-size:12px}</style></head><body><header><b>TOKO BUDI</b><span>🛒 2</span></header><div class=search><input placeholder="Cari produk..."></div><div class=hero><h1>Diskon 50%<br>Hari Ini Aja!</h1><p>Gratis Ongkir • Bayar di Tempat • 100% Original</p></div><div class=grid><div class=card><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"><div><b>Jam Tangan Premium</b><div class=pr>Rp 89.000 <s style="color:#999;font-size:10px">Rp 180.000</s></div><a class=btn>Checkout via Telegram</a></div></div><div class=card><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"><div><b>Sepatu Sneakers</b><div class=pr>Rp 149.000</div><a class=btn>Checkout via Telegram</a></div></div><div class=card><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"><div><b>Headphone Bluetooth</b><div class=pr>Rp 99.000</div><a class=btn>Checkout via Telegram</a></div></div><div class=card><img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600"><div><b>Kacamata Hitam</b><div class=pr>Rp 45.000</div><a class=btn>Checkout via Telegram</a></div></div></div><p style="text-align:center;color:#999;font-size:11px;padding:14px">Demo Toko Online • GELCHO DEV • Kalau order, produk diganti jadi produk kamu</p></body></html>';
+  }
+  if(slug==='bisnis-pro'){
+    return '<!DOCTYPE html><html><head><meta name=viewport content="width=device-width,initial-scale=1"><style>*{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}body{background:#fff}header{padding:14px;display:flex;justify-content:space-between;align-items:center}header b{color:#2563eb}.hero{background:#2563eb;color:#fff;padding:28px 16px}.hero h1{font-size:26px;line-height:1.2}.hero p{font-size:13px;margin-top:8px;opacity:.9}.hero a{display:inline-block;background:#fff;color:#2563eb;padding:11px 18px;border-radius:100px;font-weight:800;margin-top:14px;font-size:13px}.sec{padding:20px 16px}.sec h2{font-size:18px;margin-bottom:10px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}.cards div{background:#eff6ff;border-radius:12px;padding:14px}.cards b{font-size:13px}.cards p{font-size:11px;color:#64748b;margin-top:4px;line-height:1.5}.price{background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:14px;margin-top:12px;display:flex;justify-content:space-between;align-items:center}.price b{color:#2563eb;font-size:18px}</style></head><body><header><b>PT MAJU JAYA</b><span>Menu</span></header><div class=hero><h1>Solusi Bisnis<br>Untuk Perusahaan<br>Modern.</h1><p>Dipercaya 200+ perusahaan di Indonesia. Profesional, cepat, terpercaya.</p><a>Hubungi Kami →</a></div><div class=sec><h2>Layanan Kami</h2><div class=cards><div><b>💻 Jasa Website</b><p>Company profile, toko online, landing page.</p></div><div><b>📈 Digital Marketing</b><p>Iklan, SEO, sosmed management.</p></div><div><b>🎨 Desain Grafis</b><p>Logo, banner, kemasan produk.</p></div><div><b>🛠️ IT Support</b><p>Maintenance & konsultasi IT.</p></div></div><div class=price><div><b>Paket Bisnis</b><br><span style="font-size:11px;color:#64748b">Termasuk hosting + domain</span></div><b>Rp 100rb</b></div></div><p style="text-align:center;color:#999;font-size:11px;padding:14px">Demo Business Pro • GELCHO DEV</p></body></html>';
+  }
+  if(slug==='undangan-nikah'){
+    return '<!DOCTYPE html><html><head><meta name=viewport content="width=device-width,initial-scale=1"><style>*{margin:0;padding:0;box-sizing:border-box;font-family:Georgia,serif}body{background:#fdf6f0;text-align:center}header{padding:20px}header small{letter-spacing:4px;color:#b08d57;font-size:10px}.hero{padding:20px 16px}.hero h1{font-size:32px;color:#5b3a1a;line-height:1.2}.hero p{color:#8a6a4a;margin-top:8px;font-size:13px}.count{display:flex;justify-content:center;gap:10px;margin:18px 0}.count div{background:#fff;border:1px solid #e8d5b5;border-radius:12px;padding:12px;width:68px}.count b{font-size:20px;color:#5b3a1a}.count span{font-size:10px;color:#999}.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}.gal img{width:100%;height:130px;object-fit:cover;border-radius:10px}.btn{display:inline-block;background:#5b3a1a;color:#fff;padding:13px 22px;border-radius:100px;margin:10px;font-weight:700}.card{background:#fff;margin:14px;border-radius:14px;padding:16px;text-align:left}.card b{color:#5b3a1a}.card p{font-size:12px;color:#666;margin-top:6px;line-height:1.6}</style></head><body><header><small>THE WEDDING OF</small></header><div class=hero><h1>Rani & Doni</h1><p>Minggu, 14 Februari 2027 • Jakarta</p><p>“Dan di antara tanda-tanda kebesaran-Nya, Dia menciptakan pasangan untukmu agar kamu merasa tenang.”</p></div><div class=count><div><b>128</b><br><span>Hari</span></div><div><b>12</b><br><span>Jam</span></div><div><b>30</b><br><span>Menit</span></div><div><b>45</b><br><span>Detik</span></div></div><div class=gal><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=600"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=600"></div><a class=btn>Konfirmasi Kehadiran (RSVP)</a><div class=card><b>📍 Lokasi Acara</b><p>Gedung Serbaguna Jakarta<br>Akad: 09.00 WIB • Resepsi: 11.00 - 13.00 WIB</p></div><p style="color:#999;font-size:11px;padding:14px">Demo Undangan Nikah • GELCHO DEV</p></body></html>';
+  }
+  return '';
+}
+function bukaDemo(slug){
+  var d = DEMOS[slug];
+  if(!d) return;
+  tutupPopup();
+  document.getElementById('demoOrderBtn').onclick = function(){ tutupDemo(); bukaOrder(d.nama, d.harga); };
+  var frame = document.getElementById('demoFrame');
+  if(d.external){
+    frame.removeAttribute('srcdoc');
+    frame.src = d.external;
+  } else {
+    frame.removeAttribute('src');
+    frame.srcdoc = demoHTML(slug);
+  }
+  document.getElementById('demoBg').classList.add('show');
+  document.body.style.overflow = 'hidden';
+  try{ history.pushState({demo:slug}, '', '/demo/' + slug); }catch(e){}
+  window.scrollTo(0,0);
+}
+function tutupDemo(){
+  document.getElementById('demoBg').classList.remove('show');
+  var f = document.getElementById('demoFrame');
+  f.removeAttribute('srcdoc'); f.removeAttribute('src');
+  document.body.style.overflow = '';
+  try{ history.pushState({}, '', '/'); }catch(e){}
+}
+window.addEventListener('popstate', function(){
+  if(document.getElementById('demoBg').classList.contains('show')) tutupDemo();
+});
+function tutupMenu(){ document.getElementById('menu').classList.remove('show'); }
+function toggleFaq(btn){
+  var item = btn.parentElement;
+  var ans = item.querySelector('.faq-a');
+  var isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(function(f){ f.classList.remove('open'); f.querySelector('.faq-a').style.maxHeight = '0px'; });
+  if(!isOpen){ item.classList.add('open'); ans.style.maxHeight = ans.scrollHeight + 'px'; }
+}
+function bukaPopup(slug){
+  var d = DEMOS[slug];
+  if(!d) return;
+  document.getElementById('popupJudul').innerText = d.nama;
+  document.getElementById('popupHarga').innerText = d.harga + ' • Termasuk Hosting + Domain • Gulir ke bawah untuk lihat full';
+  document.getElementById('popupImg').src = d.img;
+  document.getElementById('popupDemo').onclick = function(){ bukaDemo(slug); };
+  document.getElementById('popupOrder').onclick = function(){ tutupPopup(); bukaOrder(d.nama, d.harga); };
+  document.getElementById('popupBg').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function tutupPopup(){ document.getElementById('popupBg').classList.remove('show'); document.body.style.overflow = ''; }
+function bukaOrder(namaTemplate, harga){
+  document.getElementById('orderTemplateNama').innerText = namaTemplate;
+  document.getElementById('orderTemplateHarga').innerText = harga;
+  document.getElementById('fTemplate').value = namaTemplate + ' - ' + harga;
+  document.getElementById('orderBg').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function tutupOrder(){ document.getElementById('orderBg').classList.remove('show'); document.body.style.overflow = ''; }
+function getRiwayat(){
+  try{ return JSON.parse(localStorage.getItem('gelcho_orders') || '[]'); }catch(e){ return []; }
+}
+function simpanRiwayat(order){
+  var list = getRiwayat();
+  list.unshift(order);
+  localStorage.setItem('gelcho_orders', JSON.stringify(list));
+  updateBadge();
+}
+function updateBadge(){
+  var n = getRiwayat().length;
+  var b = document.getElementById('riwayatBadge');
+  if(n>0){ b.style.display='inline-block'; b.innerText = n; } else { b.style.display='none'; }
+}
+function kirimPendaftaran(){
+  var nama = document.getElementById('fNama').value.trim();
+  var kontak = document.getElementById('fKontak').value.trim();
+  var namaWeb = document.getElementById('fNamaWeb').value.trim();
+  var domain = document.getElementById('fDomain').value.trim();
+  var template = document.getElementById('fTemplate').value;
+  var bayar = document.getElementById('fBayar').value;
+  var catatan = document.getElementById('fCatatan').value.trim();
+  var setuju = document.getElementById('fSetuju').checked;
+  if(!nama || !kontak || !namaWeb || !domain){ alert('Isi dulu yang ada tanda * ya mas!'); return; }
+  if(!setuju){ alert('Centang dulu "Saya menyetujui semua syarat & ketentuan"'); return; }
+  var id = 'GELCHO-' + Math.floor(1000 + Math.random()*9000);
+  var tanggal = new Date().toLocaleDateString('id-ID', {day:'numeric', month:'long', year:'numeric'});
+  dataOrder = {id:id, nama:nama, kontak:kontak, namaWeb:namaWeb, domain:domain, template:template, bayar:bayar, catatan:catatan, tanggal:tanggal};
+  simpanRiwayat(dataOrder);
+  document.getElementById('orderId').innerText = id;
+  document.getElementById('successDetail').innerText = template + ' • Bayar via ' + bayar;
+  tutupOrder();
+  document.getElementById('successBg').classList.add('show');
+}
+function hubungiTelegram(){
+  var pesan = 'Halo GELCHO DEV! Saya baru daftar beli website.%0A%0A' + 'ID Pesanan: ' + dataOrder.id + '%0A' + 'Nama: ' + encodeURIComponent(dataOrder.nama) + '%0A' + 'Telegram / WA: ' + encodeURIComponent(dataOrder.kontak) + '%0A' + 'Nama Website: ' + encodeURIComponent(dataOrder.namaWeb) + '%0A' + 'Domain Diinginkan: ' + encodeURIComponent(dataOrder.domain) + '%0A' + 'Template: ' + encodeURIComponent(dataOrder.template) + '%0A' + 'Pembayaran: ' + encodeURIComponent(dataOrder.bayar) + '%0A' + 'Catatan: ' + encodeURIComponent(dataOrder.catatan || '-') + '%0A%0A' + 'Saya sudah menyetujui semua syarat & ketentuan. Mohon konfirmasi ya!';
+  window.open('https://t.me/gelchodev?text=' + pesan, '_blank');
+}
+function tutupSukses(){ document.getElementById('successBg').classList.remove('show'); document.body.style.overflow = ''; }
+function bukaRiwayat(){
+  tutupMenu();
+  renderRiwayat();
+  document.getElementById('historyBg').classList.add('show');
+  document.body.style.overflow = 'hidden';
+  window.scrollTo(0,0);
+}
+function tutupRiwayat(){ document.getElementById('historyBg').classList.remove('show'); document.body.style.overflow = ''; }
+function renderRiwayat(){
+  var list = getRiwayat();
+  document.getElementById('statTotal').innerText = list.length + ' Website';
+  var wrap = document.getElementById('historyList');
+  if(list.length===0){
+    wrap.innerHTML = '<div class="history-empty"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#cbd5e1" stroke-width="1.5"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14h6M9 18h6"/></svg><p style="margin-top:10px"><b>Belum Ada Pembelian</b><br>Kamu belum pernah beli website di HP ini.<br>Pilih template dulu, yuk!</p></div>';
+    return;
+  }
+  var html = '';
+  list.forEach(function(o, idx){
+    var hargaTxt = o.template.indexOf('Rp') !== -1 ? 'Rp' + o.template.split('Rp')[1].trim() : '';
+    html += '<div class="history-card"><div class="h-top"><div><b>' + o.namaWeb + '</b><br><small>' + o.id + ' • ' + o.tanggal + '</small></div><span class="h-price">' + hargaTxt + '</span></div>'
+            + '<div class="h-detail"><b>Template:</b> ' + o.template + '<br><b>Domain:</b> ' + o.domain + '<br><b>Nama:</b> ' + o.nama + ' • <b>Kontak:</b> ' + o.kontak + '<br><b>Bayar:</b> ' + o.bayar + (o.catatan ? '<br><b>Catatan:</b> ' + o.catatan : '') + '</div>'
+            + '<div class="h-actions"><button class="wa" onclick="tanyaOrder(' + idx + ')">Tanya Admin ↗</button><button class="del" onclick="hapusOrder(' + idx + ')">Hapus</button></div></div>';
+  });
+  wrap.innerHTML = html;
+}
+function tanyaOrder(idx){
+  var o = getRiwayat()[idx];
+  var pesan = 'Halo Admin! Saya mau tanya soal pembelian saya.%0A%0AID: ' + o.id + '%0ANama Web: ' + encodeURIComponent(o.namaWeb) + '%0ATemplate: ' + encodeURIComponent(o.template);
+  window.open('https://t.me/gelchodev?text=' + pesan, '_blank');
+}
+function hapusOrder(idx){
+  if(!confirm('Hapus riwayat pembelian ini?')) return;
+  var list = getRiwayat();
+  list.splice(idx, 1);
+  localStorage.setItem('gelcho_orders', JSON.stringify(list));
+  updateBadge();
+  renderRiwayat();
+}
+updateBadge();
+var revealObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){ e.target.classList.add('show'); revealObserver.unobserve(e.target); }
+  });
+}, {threshold: 0.12});
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-zoom').forEach(function(el){
+  if(!el.classList.contains('show')) revealObserver.observe(el);
+});
+window.addEventListener('scroll', function(){
+  var y = window.scrollY;
+  var ai = document.getElementById('aiBtn');
+  var bubble = document.getElementById('aiBubble');
+  if(y > 250){ ai.classList.add('show'); bubble.classList.add('show'); } else { ai.classList.remove('show'); bubble.classList.remove('show'); }
+  setTimeout(function(){ bubble.classList.remove('show'); }, 6000);
+});
+function toggleAI(){
+  var c = document.getElementById('aiChat');
+  c.classList.toggle('show');
+  document.getElementById('aiBubble').classList.remove('show');
+}
+function kirimCepat(teks){ document.getElementById('aiInput').value = teks; kirimAI(); }
+function kirimAI(){
+  var input = document.getElementById('aiInput');
+  var teks = input.value.trim();
+  if(!teks) return;
+  tambahMsg(teks, 'user');
+  input.value = '';
+  setTimeout(function(){ tambahMsg(jawabAI(teks), 'ai'); }, 600);
+}
+function tambahMsg(teks, siapa){
+  var body = document.getElementById('aiBody');
+  var d = document.createElement('div');
+  d.className = 'msg ' + siapa;
+  d.innerHTML = teks + '<small>' + (siapa==='ai' ? 'AI GELCHO • GELCHO DEV' : 'Kamu') + '</small>';
+  body.appendChild(d);
+  body.scrollTop = body.scrollHeight;
+}
+function jawabAI(t){
+  var q = t.toLowerCase();
+  var topikWeb = ['web','website','situs','template','harga','biaya','murah','order','beli','pesan','bayar','pembayaran','qris','dana','transfer','hosting','domain','revisi','lama','hari','custom','toko','online','undangan','bisnis','komunitas','geng','tongkrongan','company','profile','portofolio','desain','buat','bikin','gelcho','dev','cara','demo','contoh','fitur','nama','link','online','jualan','nikah','admin','telegram','daftar','pendaftaran','syarat','garansi','diskon','promo','murah','riwayat','pesanan','pembelian','status','cek','faq','tanya','sering'];
+  var adaWeb = topikWeb.some(function(k){ return q.includes(k); });
+  if(!adaWeb){
+    return 'Maaf ya<br><br>Saya <b>hanya bisa jawab seputar website & beli website di GELCHO DEV</b> aja.<br><br>Saya tidak menerima pertanyaan di luar itu.<br><br>Coba tanya: <b>"Berapa harga website?"</b> atau <b>"Cara order gimana?"</b>';
+  }
+  if(q.includes('demo')) return 'Buat lihat demo, klik aja tombol <b>Lihat Demo</b>. Nanti kebuka halaman baru di dalam web ini, link-nya jadi <b>gelchodev.com/demo/nama-template</b>, bukan pindah ke web lain. Di atasnya ada tombol <b>← Kembali</b> dan <b>Order Ini</b>. Coba klik salah satu template ya!';
+  if(q.includes('faq')||q.includes('sering ditanya')) return 'FAQ-nya ada di bawah, di bagian <b>FAQ • Tanya Jawab</b>. Klik aja pertanyaan-nya, jawabannya langsung kebuka. Ada 6 pertanyaan: harga, lama pengerjaan, cara order, pembayaran, revisi, dan domain/custom.';
+  if(q.includes('riwayat')||q.includes('pembelian')) return 'Buat cek pembelian, klik <b>garis tiga</b> di pojok kanan atas → pilih <b>Riwayat Pembelian</b>. Di sana ada semua website yang pernah kamu beli: ID, nama web, template, domain, tanggal.';
+  if(q.includes('harga')||q.includes('biaya')||q.includes('murah')||q.includes('diskon')||q.includes('promo')) return 'Harga di GELCHO DEV mulai <b>Rp 50rb</b> aja, udah All In!<br><br>• Toko Online: <b>Mulai Rp 100rb</b><br>• Business Pro: <b>Mulai Rp 100rb</b><br>• Undangan Nikah: <b>Mulai Rp 75rb</b><br>• Tongkrongan / Geng: <b>Mulai Rp 75rb</b><br><br>Semua sudah <b>termasuk hosting + domain</b>, gak ada biaya tambahan lagi. Mau yang mana?';
+  if(q.includes('cara')||q.includes('order')||q.includes('beli')||q.includes('pesan')||q.includes('daftar')||q.includes('pendaftaran')) return 'Cara order gampang banget, 3 langkah aja:<br><br><b>1. Pilih Template</b> di katalog atas<br><b>2. Klik Order</b> → isi Form Pendaftaran (nama, nama web, domain)<br><b>3. Centang setuju</b> → klik Daftar → klik Hubungi Telegram<br><br>Abis itu admin langsung konfirmasi pembayaran & kerjain web kamu 1-3 hari. Mau langsung order sekarang? Klik tombol <b>Order</b> di template yang kamu suka ya!';
+  if(q.includes('template')) return 'Template yang ada di GELCHO DEV:<br><br><b>Toko Online — Shopee Style (Mulai Rp 100rb)</b> — Best Seller, katalog + checkout Telegram<br><b>Business Pro (Mulai Rp 100rb)</b> — Company Profile<br><b>Undangan Nikah (Mulai Rp 75rb)</b> — Countdown + RSVP + Galeri<br><b>Tongkrongan / Geng (Mulai Rp 75rb)</b> — Profil + Jadwal<br><br>Semua bisa diklik gambarnya buat lihat full-nya di pop up. Kamu mau buat web apa? Toko, undangan, atau bisnis?';
+  if(q.includes('hosting')) return '<b>Hosting</b> itu tempat nyimpen file website kamu biar bisa online 24 jam. Di GELCHO DEV, <b>hosting udah termasuk</b> di harga, jadi kamu gak perlu beli hosting sendiri & gak perlu ribet setting.';
+  if(q.includes('domain')) return '<b>Domain</b> itu nama alamat web kamu, contoh: <b>tokobudi.com</b>. Di GELCHO DEV, <b>domain juga udah termasuk</b> di harga. Nanti pas isi form pendaftaran, kamu tulis domain yang kamu mau, admin yang urus sisanya.';
+  if(q.includes('bayar')||q.includes('pembayaran')||q.includes('qris')||q.includes('dana')||q.includes('transfer')) return 'Pembayaran bisa lewat:<br><br>• <b>QRIS</b><br>• <b>DANA</b><br>• <b>Transfer Bank</b><br><br>Pilih aja di form pendaftaran. Setelah bayar & dikonfirmasi admin, web kamu langsung dikerjain 1-3 hari.';
+  if(q.includes('revisi')||q.includes('garansi')) return 'Tenang, ada <b>Garansi Revisi Gratis</b> sampai kamu bilang mantap!<br><br>Kalau ada tulisan, warna, atau foto yang mau diganti, tinggal bilang aja, admin bantu revisi sampai sesuai.';
+  if(q.includes('lama')||q.includes('hari')||q.includes('berapa lama')||q.includes('kapan jadi')) return 'Pengerjaan <b>1-3 hari</b> aja, tergantung isi halaman web-nya. Setelah pembayaran dikonfirmasi, admin langsung kerjain, revisi, terus kirim link web kamu yang udah online.';
+  if(q.includes('custom')||q.includes('sendiri')||q.includes('desain')) return 'Bisa banget <b>Custom Sendiri</b>! Kalau mau beda total dari template, ceritain aja maumu di form pendaftaran bagian Catatan. Admin bikinin dari nol, tetap termasuk hosting + domain.';
+  if(q.includes('toko')||q.includes('jualan')||q.includes('online')) return 'Buat <b>Toko Online</b>, template paling laris itu <b>Toko Online — Shopee Style Mulai Rp 100rb</b>. Ada katalog produk + tombol checkout langsung ke Telegram kamu. Cocok banget buat jualan. Mau lihat demo-nya? Klik gambar template-nya ya!';
+  if(q.includes('undangan')||q.includes('nikah')) return 'Buat <b>Undangan Nikah</b>, ada template <b>Undangan Nikah Elegan Mulai Rp 75rb</b>. Fiturnya: Countdown, RSVP, Galeri foto. Tinggal ganti nama & tanggal aja, langsung bisa di-share ke tamu.';
+  if(q.includes('tongkrongan')||q.includes('geng')) return 'Buat <b>Tongkrongan / Geng</b>, ada template <b>Tongkrongan / Geng Mulai Rp 75rb</b>. Demo aslinya bisa dilihat di <b>gelchodev.com/demo/tongkrongan</b>. Ada profil ketua + jadwal nongkrong. Coba klik Lihat Demo ya!';
+  if(q.includes('halo')||q.includes('hai')||q.includes('hi')||q.includes('hello')) return 'Halo! Saya <b>AI GELCHO</b>. Tanya apa aja seputar website & beli website di sini ya. Coba tanya: <b>"Berapa harga website?"</b> atau <b>"Cara order gimana?"</b>';
+  if(q.includes('contoh')||q.includes('lihat')) return 'Buat lihat demo, klik aja <b>gambar template</b>-nya, nanti muncul pop up yang bisa di-gulir full, atau klik tombol <b>Lihat Demo</b>. Di situ kamu bisa lihat web aslinya.';
+  if(q.includes('gelcho')||q.includes('admin')||q.includes('telegram')) return '<b>GELCHO DEV</b> itu jasa pembuatan website template & custom. Admin-nya di Telegram <b>@gelchodev</b>. Tapi buat order, jangan langsung ke Telegram ya, isi <b>Form Pendaftaran</b> dulu biar data kamu lengkap, baru diteruskan ke Telegram.';
+  return 'Boleh, saya bantu jawab seputar website di GELCHO DEV ya!<br><br>Kamu mau tanya soal <b>harga, template, cara order, hosting, domain, pembayaran, revisi, atau custom</b>?<br><br>Coba ketik salah satu itu, atau klik tombol cepat di bawah chat ini.';
+}
+</script>
+
+</body>
+</html>
