@@ -10,10 +10,10 @@
 <meta property="og:site_name" content="GELCHO DEV">
 <meta property="og:title" content="GELCHO DEV — Website + Hosting + Domain, Mulai Rp 50rb">
 <meta property="og:description" content="Order sekali, langsung beres. Sudah termasuk hosting + domain. Pengerjaan 1-3 hari, revisi gratis sampai sesuai.">
-<meta property="og:image" content="https://image.thum.io/get/width/1200/crop/630/https://gelchodev.my.id">
+<meta property="og:image" content="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://gelchodev.my.id">
+<meta property="og:url" content="https://gelchodev.vercel.app">
 <meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="icon" href="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp" type="image/png" sizes="48x48">
@@ -199,6 +199,11 @@
   .ai-btn .dot2{position:absolute;top:2px;right:2px;width:14px;height:14px;background:#22c55e;border:2.5px solid #fff;border-radius:50%}
   .ai-bubble{position:fixed;right:16px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:599;background:#0f172a;color:#fff;padding:11px 13px;border-radius:16px 16px 5px 16px;font-size:11px;font-weight:700;box-shadow:0 10px 30px rgba(0,0,0,.25);transform:translateY(10px);opacity:0;pointer-events:none;transition:.3s;max-width:240px;line-height:1.5}
   .ai-bubble.show{transform:translateY(0);opacity:1}
+  /* Tambahan tombol TikTok mengambang; AI berada tepat di atasnya */
+  .ai-btn{bottom:calc(96px + env(safe-area-inset-bottom))}
+  .ai-bubble{bottom:calc(168px + env(safe-area-inset-bottom))}
+  .tiktok-float{position:fixed;right:16px;bottom:calc(24px + env(safe-area-inset-bottom));z-index:600;width:60px;height:60px;background:#111827;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.28),0 4px 10px rgba(0,0,0,.15);border:2.5px solid #fff;cursor:pointer;transition:transform .2s ease}
+  .tiktok-float:active{transform:scale(.94)}
   .ai-chat{position:fixed;right:12px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:601;width:calc(100vw - 24px);max-width:370px;height:520px;max-height:calc(100vh - 130px);background:#fff;border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.3);display:none;flex-direction:column;overflow:hidden;border:1px solid #e2e8f0}
   .ai-chat.show{display:flex}
   .ai-head{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;padding:14px;display:flex;gap:11px;align-items:center}
@@ -289,7 +294,7 @@
   <a href="#custom" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg><div>Custom Sendiri<small>Request desain dari nol</small></div></a>
   <button class="menu-item" onclick="bukaRiwayat()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14h6M9 18h6"/></svg><div>Riwayat Pembelian<small>Lihat website yang pernah dibeli</small></div><span class="badge" id="riwayatBadge" style="display:none">0</span></button>
   <a class="tg" href="https://t.me/gelchodev" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M9.04 15.314l-.38 5.32c.55 0 .79-.24 1.08-.53l2.6-2.49 5.39 3.94c.99.54 1.7.26 1.97-.92L23.9 3.7c.2-.95-.34-1.32-1.03-1.08L2.1 10.3c-.98.38-.97 1.33.18 1.56l5.3 1.66 12.3-7.7c.58-.36 1.1-.16.67.22l-11.53 9.37z"/></svg><div>Chat Telegram<small>Order & tanya-tanya</small></div></a>
-  <a class="tg" href="https://testimonigelcho.vercel.app" target="_blank" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><div>Testimoni<small>Bukti transaksi</small></div></a>
+<a class="tg" href="https://testimonigelcho.vercel.app" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M9.04 15.314l-.38 5.32c.55 0 .79-.24 1.08-.53l2.6-2.49 5.39 3.94c.99.54 1.7.26 1.97-.92L23.9 3.7c.2-.95-.34-1.32-1.03-1.08L2.1 10.3c-.98.38-.97 1.33.18 1.56l5.3 1.66 12.3-7.7c.58-.36 1.1-.16.67.22l-11.53 9.37z"/></svg><div>Testimoni<small>Bukti Transaksi</small></div></a>
 </div>
 
 <div class="hero">
@@ -317,8 +322,8 @@
       <div class="tpl-body"><h3>Toko Online — Shopee Style</h3><p>Katalog + Checkout Telegram • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 100rb</div><span class="terjual"><i></i>18 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('toko-online')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('Toko Online — Shopee Style','Rp 100rb')">Order</button></div></div>
     </div>
     <div class="tpl reveal delay-1">
-      <div class="thumb" onclick="bukaPopup('bisnis-pro')"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800"><span class="tag">BISNIS</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 5.0</span></div>
-      <div class="tpl-body"><h3>Business Pro — Biru Putih</h3><p>Company Profile + Harga • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 100rb</div><span class="terjual"><i></i>15 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('bisnis-pro')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('Business Pro — Biru Putih','Rp 100rb')">Order</button></div></div>
+      <div class="thumb" onclick="bukaPopup('bisnis-pro')"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgoture-analisis.vercel.app?w=800"><span class="tag">BISNIS</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 5.0</span></div>
+      <div class="tpl-body"><h3>GOTURE — Website Analisis</h3><p>Website GOTURE Analisis • Hosting + Domain</p><div style="display:flex;justify-content:space-between;align-items:center"><div class="harga"><span class="mulai">Mulai</span> Rp 100rb</div><span class="terjual"><i></i>15 terjual</span></div><div class="btn-row"><button class="btn-demo" onclick="bukaDemo('bisnis-pro')">Lihat Demo</button><button class="btn-order" onclick="bukaOrder('GOTURE — Website Analisis','Rp 100rb')">Order</button></div></div>
     </div>
     <div class="tpl reveal">
       <div class="thumb" onclick="bukaPopup('undangan-nikah')"><img src="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800"><span class="tag new">BARU</span><span class="rating"><svg width="10" height="10" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6L8 13.8 2 9.2h7.6L12 2z"/></svg> 4.8</span></div>
@@ -526,6 +531,13 @@
 
 <div class="ai-bubble" id="aiBubble"><span style="display:flex;gap:6px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="2"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V5M9 5h6"/><circle cx="9" cy="13" r="1.2" fill="#a78bfa"/><circle cx="15" cy="13" r="1.2" fill="#a78bfa"/><path d="M9 17h6"/></svg> Halo! Saya AI GELCHO</span><span style="font-weight:600;color:#cbd5e1">Tanya apa aja seputar website & cara beli di sini!</span></div>
 <button class="ai-btn" id="aiBtn" onclick="toggleAI()"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V5"/><path d="M9 5h6"/><path d="M8 5V3.5M16 5V3.5"/><circle cx="9" cy="13" r="1.3" fill="white" stroke="none"/><circle cx="15" cy="13" r="1.3" fill="white" stroke="none"/><path d="M9.5 16.5h5"/></svg><span class="dot2"></span></button>
+<a class="tiktok-float" href="https://www.tiktok.com/@gelchodevreal?_r=1&_t=ZS-9CSxHlgKxU4" target="_blank" rel="noopener noreferrer" aria-label="TikTok GELCHO DEV">
+  <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true">
+    <path fill="#25F4EE" d="M16.7 3c.3 2.1 1.5 3.4 3.3 3.6v3.1c-1.2.1-2.3-.3-3.3-.9v6.4c0 3.2-2.5 5.8-5.8 5.8a5.7 5.7 0 0 1-5.8-5.7c0-3.2 2.6-5.8 5.8-5.8.4 0 .8 0 1.2.1v3.2a2.8 2.8 0 0 0-1.2-.3 2.7 2.7 0 1 0 2.7 2.7V3h3.1z"/>
+    <path fill="#FE2C55" d="M15.2 2.5c.3 2.1 1.5 3.4 3.3 3.6v3.1c-1.2.1-2.3-.3-3.3-.9v6.4c0 3.2-2.5 5.8-5.8 5.8a5.7 5.7 0 0 1-5.8-5.7c0-3.2 2.6-5.8 5.8-5.8.4 0 .8 0 1.2.1v3.2a2.8 2.8 0 0 0-1.2-.3 2.7 2.7 0 1 0 2.7 2.7V2.5h3.1z"/>
+    <path fill="#fff" d="M16 3c.3 2.1 1.5 3.4 3.3 3.6v3.1c-1.2.1-2.3-.3-3.3-.9v6.4c0 3.2-2.5 5.8-5.8 5.8a5.7 5.7 0 0 1-5.8-5.7c0-3.2 2.6-5.8 5.8-5.8.4 0 .8 0 1.2.1v3.2a2.8 2.8 0 0 0-1.2-.3 2.7 2.7 0 1 0 2.7 2.7V3H16z"/>
+  </svg>
+</a>
 
 <div class="ai-chat" id="aiChat">
   <div class="ai-head">
@@ -550,7 +562,7 @@
 var dataOrder = {};
 var DEMOS = {
   'toko-online': {nama:'Toko Online — Shopee Style', harga:'Rp 100rb', img:'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&q=80', slug:'toko-online'},
-  'bisnis-pro': {nama:'Business Pro — Biru Putih', harga:'Rp 100rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800', slug:'bisnis-pro'},
+  'bisnis-pro': {nama:'GOTURE — Website Analisis', harga:'Rp 100rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fgoture-analisis.vercel.app?w=800', slug:'bisnis-pro', external:'https://goture-analisis.vercel.app'},
   'undangan-nikah': {nama:'Undangan Nikah Elegan', harga:'Rp 75rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduol.vercel.app?w=800', slug:'undangan-nikah'},
   'tongkrongan': {nama:'Tongkrongan / Geng', harga:'Rp 75rb', img:'https://s.wordpress.com/mshots/v1/https%3A%2F%2Fqiduolthe-of.vercel.app?w=800', slug:'tongkrongan', external:'https://qiduolthe-of.vercel.app'}
 };
@@ -594,7 +606,10 @@ function tutupDemo(){
 window.addEventListener('popstate', function(){
   if(document.getElementById('demoBg').classList.contains('show')) tutupDemo();
 });
-function tutupMenu(){ document.getElementById('menu').classList.remove('show'); }
+function tutupMenu(){
+  document.getElementById('menu').classList.remove('show');
+  document.querySelector('.hamburger').classList.remove('active');
+}
 function toggleFaq(btn){
   var item = btn.parentElement;
   var ans = item.querySelector('.faq-a');
@@ -766,5 +781,22 @@ function jawabAI(t){
 }
 </script>
 
+
+<script>
+// Perbaikan menu: tutup saat memilih item atau mengetuk area di luar menu.
+(function(){
+  var menu = document.getElementById('menu');
+  var hamburger = document.querySelector('.hamburger');
+  if(!menu || !hamburger) return;
+  menu.addEventListener('click', function(){ tutupMenu(); });
+  document.addEventListener('click', function(event){
+    if(menu.classList.contains('show') &&
+       !menu.contains(event.target) &&
+       !hamburger.contains(event.target)){
+      tutupMenu();
+    }
+  });
+})();
+</script>
 </body>
 </html>
