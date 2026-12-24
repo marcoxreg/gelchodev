@@ -273,6 +273,56 @@
     .footer-in{grid-template-columns:1fr}
     .ai-chat{height:540px}
   }
+
+#gelAuthView{display:none;position:fixed;inset:0;z-index:10000;background:#f6f9ff;overflow:auto;padding:24px 16px}
+body.gel-auth #gelAuthView{display:flex;align-items:center;justify-content:center}
+body.gel-auth>header,body.gel-auth>.menu,body.gel-auth>.hero,body.gel-auth>main,body.gel-auth>footer,body.gel-auth>.popup-bg,body.gel-auth>.order-bg,body.gel-auth>.demo-bg,body.gel-auth>.history-bg,body.gel-auth>.ai-modal,body.gel-auth>.ai-float{display:none!important}
+.gel-auth-card{width:100%;max-width:420px;background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:25px;box-shadow:0 18px 55px #0f172a12;position:relative}
+.gel-auth-card h2{font-size:25px;margin:12px 0 5px}.gel-auth-card p{color:#64748b;font-size:13px;margin-bottom:18px}
+.gel-auth-card input{display:block;width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:11px;margin:10px 0;font-size:14px}
+.gel-auth-primary,.gel-google,.gel-auth-back,.gel-logout{width:100%;padding:13px;border-radius:11px;border:0;font-weight:800;cursor:pointer;margin-top:10px}
+.gel-auth-primary{background:#2563eb;color:white}.gel-google{background:#fff;border:1px solid #cbd5e1;color:#0f172a;display:flex;align-items:center;justify-content:center;gap:10px}
+.gel-auth-back{background:#f1f5f9;color:#334155}.gel-auth-switch{text-align:center;margin-top:16px;font-size:13px;color:#64748b}.gel-auth-switch button{background:none;border:0;color:#2563eb;font-weight:800;cursor:pointer}
+#gelAuthError{color:#dc2626;font-size:13px;min-height:18px;margin-top:9px}.gel-auth-close{position:absolute;right:16px;top:16px;border:0;background:#f1f5f9;border-radius:9px;padding:8px;cursor:pointer}
+#gelAccountArea{margin-top:7px}.gel-account{display:flex;gap:10px;align-items:center;padding:12px;background:#eff6ff;color:#0f172a;border-radius:12px;overflow:hidden}.gel-avatar{width:42px;height:42px;border-radius:50%;background:#2563eb;color:white;display:flex;align-items:center;justify-content:center;font-weight:900;object-fit:cover;flex-shrink:0}.gel-account-text{min-width:0}.gel-account-text b,.gel-account-text small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gel-account-text small{font-size:11px;color:#64748b}.gel-logout{background:#eff6ff;color:#2563eb}
+.gel-header-account{display:none;position:relative;align-items:center;margin-left:auto;margin-right:10px;min-width:0}.gel-header-account.show{display:flex}.gel-profile-trigger{display:flex;align-items:center;gap:7px;border:0;background:transparent;padding:4px;cursor:pointer;min-width:0}.gel-profile-trigger img,.gel-profile-initial{width:32px;height:32px;border-radius:50%;object-fit:cover;flex-shrink:0}.gel-profile-initial{display:flex;align-items:center;justify-content:center;background:#2563eb;color:#fff;font-size:13px;font-weight:800}.gel-profile-name{font-size:12px;font-weight:800;color:#0f172a;max-width:105px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.gel-profile-pop{display:none;position:absolute;right:0;top:calc(100% + 8px);width:220px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;box-shadow:0 10px 30px #0f172a20;z-index:150}.gel-profile-pop.show{display:block}.gel-profile-pop b,.gel-profile-pop small{display:block;overflow-wrap:anywhere}.gel-profile-pop small{font-size:11px;color:#64748b;margin-top:4px}.gel-profile-pop .gel-logout{margin-top:10px}
+/* Tambahan profil, edit profil, dan verifikasi email */
+.gel-header-account{margin-left:auto;margin-right:10px}
+.gel-profile-trigger{width:36px;height:36px;padding:2px;justify-content:center;border-radius:50%;overflow:hidden}
+.gel-profile-trigger img,.gel-profile-initial{width:32px;height:32px;display:block;border-radius:50%;object-fit:cover}
+.gel-profile-name{display:none!important}
+#gelEditProfileView{display:none;position:fixed;inset:0;z-index:10001;background:#f6f9ff;overflow:auto;padding:18px 16px}
+#gelEditProfileView.show{display:block}
+.gel-edit-card{max-width:440px;margin:0 auto;background:#fff;border:1px solid #e2e8f0;border-radius:20px;padding:20px;position:relative}
+.gel-edit-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.gel-edit-top button{border:0;background:#0f172a;color:#fff;width:38px;height:38px;border-radius:11px;font-size:18px;cursor:pointer}
+#gelEditPreview{width:112px;height:112px;border-radius:50%;margin:0 auto 18px;display:flex;align-items:center;justify-content:center;object-fit:cover;background:#2563eb;color:#fff;font-size:38px;font-weight:900}
+.gel-edit-card input[type=text]{width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:11px;margin:14px 0 8px;font-size:14px}
+.gel-edit-card button.gel-edit-action{width:100%;padding:13px;border:0;border-radius:11px;font-weight:800;cursor:pointer;margin-top:9px}
+.gel-edit-blue{background:#2563eb;color:#fff}.gel-edit-light{background:#eff6ff;color:#2563eb}
+#gelVerifyNotice{display:none;position:fixed;inset:0;z-index:11000;background:#0009;align-items:center;justify-content:center;padding:16px}
+#gelVerifyNotice.show{display:flex}.gel-verify-card{width:100%;max-width:390px;background:#fff;border-radius:18px;padding:22px;text-align:center}
+.gel-verify-card p{font-size:13px;color:#64748b;line-height:1.6;margin:10px 0 14px}
+.gel-verify-card button{width:100%;padding:12px;border:0;border-radius:11px;font-weight:800;margin-top:8px;cursor:pointer}
+.gel-verify-primary{background:#2563eb;color:#fff}.gel-verify-secondary{background:#eff6ff;color:#2563eb}
+
+/* Tambahan halaman aksi Firebase dan konfirmasi keluar */
+#gelActionView{display:none;position:fixed;inset:0;z-index:20000;background:#f6f9ff;overflow:auto;padding:24px 16px}
+body.gel-action #gelActionView{display:flex;align-items:center;justify-content:center}
+body.gel-action>:not(#gelActionView):not(script):not(style){display:none!important}
+.gel-action-card{width:100%;max-width:420px;background:#fff;border:1px solid #e2e8f0;border-radius:22px;padding:25px;box-shadow:0 18px 55px #0f172a12;text-align:center}
+.gel-action-card .brand{font-weight:900;color:#2563eb;margin-bottom:18px}
+.gel-action-card h2{font-size:25px;margin:8px 0 10px}
+.gel-action-card p{color:#64748b;font-size:13px;line-height:1.65;margin:10px 0 16px}
+.gel-action-card input{display:block;width:100%;padding:13px;border:1px solid #cbd5e1;border-radius:11px;margin:10px 0;font-size:14px}
+.gel-action-card button{width:100%;padding:13px;border:0;border-radius:11px;font-weight:800;cursor:pointer;margin-top:10px}
+.gel-action-primary{background:#2563eb;color:#fff}.gel-action-secondary{background:#f1f5f9;color:#334155}
+#gelActionMessage{min-height:18px;color:#dc2626;font-size:13px;margin-top:8px}
+#gelActionEmail{font-weight:800;color:#0f172a;overflow-wrap:anywhere;margin:12px 0}
+#gelLogoutConfirm{display:none;position:fixed;inset:0;z-index:21000;background:#0009;align-items:center;justify-content:center;padding:16px}
+#gelLogoutConfirm.show{display:flex}.gel-logout-card{width:100%;max-width:380px;background:#fff;border-radius:18px;padding:22px;text-align:center;box-shadow:0 18px 55px #0002}
+.gel-logout-card b{font-size:20px}.gel-logout-card p{font-size:14px;color:#64748b;margin:10px 0 16px}.gel-logout-card button{width:100%;padding:12px;border:0;border-radius:11px;font-weight:800;margin-top:8px;cursor:pointer}.gel-logout-cancel{background:#f1f5f9;color:#334155}.gel-logout-yes{background:#dc2626;color:#fff}
+
 </style>
 </head>
 <body>
@@ -282,12 +332,14 @@
     <img class="logo-img" src="https://cdn.phototourl.com/anon/2026-12-20-9026a469-0069-40ec-97de-2cd775cfc860.webp" alt="GELCHO DEV Logo">
     <div class="logo-text"><b>GELCHO <span>DEV</span></b><br><small>JASA PEMBUATAN WEBSITE</small></div>
   </a>
+  <div class="gel-header-account" id="gelHeaderAccount"><button class="gel-profile-trigger" id="gelProfileTrigger" type="button" aria-label="Edit Profil"></button></div>
   <button class="hamburger" onclick="document.getElementById('menu').classList.toggle('show');this.classList.toggle('active')">
     <span></span><span></span><span></span>
   </button>
 </header>
 
 <div class="menu" id="menu">
+<div id="gelMenuAccount" style="display:none;padding:12px 12px 8px;min-width:0"><b id="gelMenuName" style="display:block;font-size:17px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#0f172a"></b><small id="gelMenuEmail" style="display:block;font-size:11px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></small></div>
   <a href="#template" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><div>Template<small>Lihat semua katalog template</small></div></a>
   <a href="#kenapa" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4z"/></svg><div>Kenapa Kami<small>Hosting + Domain termasuk</small></div></a>
   <a href="#faq" onclick="tutupMenu()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4.5M12 17h.01"/></svg><div>FAQ<small>Pertanyaan yang sering ditanya</small></div></a>
@@ -295,6 +347,9 @@
   <button class="menu-item" onclick="bukaRiwayat()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="M9 14h6M9 18h6"/></svg><div>Riwayat Pembelian<small>Lihat website yang pernah dibeli</small></div><span class="badge" id="riwayatBadge" style="display:none">0</span></button>
   <a class="tg" href="https://t.me/gelchodev" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M9.04 15.314l-.38 5.32c.55 0 .79-.24 1.08-.53l2.6-2.49 5.39 3.94c.99.54 1.7.26 1.97-.92L23.9 3.7c.2-.95-.34-1.32-1.03-1.08L2.1 10.3c-.98.38-.97 1.33.18 1.56l5.3 1.66 12.3-7.7c.58-.36 1.1-.16.67.22l-11.53 9.37z"/></svg><div>Chat Telegram<small>Order & tanya-tanya</small></div></a>
 <a class="tg" href="https://testimonigelcho.vercel.app" target="_blank"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M9.04 15.314l-.38 5.32c.55 0 .79-.24 1.08-.53l2.6-2.49 5.39 3.94c.99.54 1.7.26 1.97-.92L23.9 3.7c.2-.95-.34-1.32-1.03-1.08L2.1 10.3c-.98.38-.97 1.33.18 1.56l5.3 1.66 12.3-7.7c.58-.36 1.1-.16.67.22l-11.53 9.37z"/></svg><div>Testimoni<small>Bukti Transaksi</small></div></a>
+<button class="menu-item" type="button" id="gelMenuEdit" style="display:none" onclick="gelOpenEditProfile()">Edit Profil</button><button class="menu-item" type="button" id="gelMenuLogout" style="display:none">Log Out</button>
+
+<div id="gelAuthMenuSlot"><button class="menu-item tg" id="gelSignUpMenu" onclick="gelOpenAuth('signup')"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="9" cy="8" r="4"/><path d="M2 21v-2a7 7 0 0 1 14 0v2M19 8v6M16 11h6"/></svg><div><b style="font-size:16px">Sign Up</b><small>Daftar / masuk akun</small></div></button></div>
 </div>
 
 <div class="hero">
@@ -558,6 +613,13 @@
   <div class="ai-limit">AI ini hanya menjawab seputar website & pembelian di GELCHO DEV. Di luar itu tidak dijawab.</div>
 </div>
 
+
+<div id="gelAuthView" aria-hidden="true"><div class="gel-auth-card"><button class="gel-auth-close" onclick="gelCloseAuth()" aria-label="Kembali">✕</button><div style="font-weight:900;color:#2563eb">GELCHO DEV</div><h2 id="gelAuthTitle">Buat akun</h2><p id="gelAuthSubtitle">Daftar untuk melanjutkan pembelian website.</p><form id="gelAuthForm"><input id="gelAuthName" placeholder="Nama" autocomplete="name"><input id="gelAuthEmail" type="email" placeholder="Email" autocomplete="email" required><input id="gelAuthPassword" type="password" placeholder="Password" autocomplete="new-password" required minlength="6"><div id="gelForgotWrap" style="display:none;text-align:right;margin-top:6px"><button type="button" id="gelForgotBtn" style="background:none;border:0;padding:4px 0;color:#2563eb;font-weight:700;cursor:pointer">Lupa sandi?</button></div><button class="gel-auth-primary" id="gelAuthSubmit" type="submit">Daftar</button></form><button class="gel-google" id="gelGoogleBtn"><svg width="19" height="19" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.7 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.76 7.18l7.73 6C44.42 37.96 46.98 31.77 46.98 24.55z"/><path fill="#FBBC05" d="M10.54 28.59A14.4 14.4 0 0 1 9.75 24c0-1.6.28-3.14.79-4.59l-7.98-6.19A23.9 23.9 0 0 0 0 24c0 3.87.93 7.54 2.56 10.78l7.98-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.91-5.8l-7.73-6c-2.15 1.45-4.9 2.3-8.18 2.3-6.26 0-11.57-4.2-13.46-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Daftar dengan Google</button><div id="gelAuthError" role="alert"></div><div class="gel-auth-switch" id="gelAuthSwitch">Sudah punya akun? <button type="button" onclick="gelSetMode('signin')">Sign In</button></div></div></div>
+<div id="gelEditProfileView" aria-hidden="true"><div class="gel-edit-card"><div class="gel-edit-top"><b>Edit Profil</b><button type="button" onclick="gelCloseEditProfile()" aria-label="Kembali">✕</button></div><div id="gelEditPreview"></div><input id="gelEditFile" type="file" accept="image/*" hidden><button class="gel-edit-action gel-edit-light" type="button" onclick="document.getElementById('gelEditFile').click()">Ganti Foto dari Galeri</button><input id="gelEditName" type="text" placeholder="Nama"><button class="gel-edit-action gel-edit-blue" type="button" id="gelSaveProfile">Simpan</button><button class="gel-edit-action gel-edit-light" type="button" id="gelResetProfilePhoto">Pakai Foto Awal Lagi</button></div></div>
+<div id="gelVerifyNotice" role="dialog" aria-modal="true"><div class="gel-verify-card"><b>Verifikasi Email</b><p id="gelVerifyText">Cek email kamu, klik link verifikasi di email buat bisa beli. Cek juga folder spam.</p><button type="button" class="gel-verify-primary" id="gelResendVerify">Kirim Ulang Link</button><button type="button" class="gel-verify-secondary" id="gelCheckVerify">Sudah Klik, Cek Lagi</button></div></div>
+<div id="gelActionView" aria-live="polite"><div class="gel-action-card"><div class="brand">GELCHO DEV</div><div id="gelActionContent"><h2>Memproses...</h2><p>Mohon tunggu sebentar.</p></div></div></div>
+<div id="gelLogoutConfirm" role="dialog" aria-modal="true" aria-labelledby="gelLogoutTitle"><div class="gel-logout-card"><b id="gelLogoutTitle">Keluar dari Akun?</b><p>Apakah kamu yakin ingin keluar?</p><button type="button" class="gel-logout-cancel" id="gelLogoutCancel">Batal</button><button type="button" class="gel-logout-yes" id="gelLogoutYes">Ya, Keluar</button></div></div>
+
 <script>
 var dataOrder = {};
 var DEMOS = {
@@ -797,6 +859,166 @@ function jawabAI(t){
     }
   });
 })();
+</script>
+<script>window.gelGoogleLogoMarkup=`<svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>`;window.gelGoogleButtonMarkup=function(label){return window.gelGoogleLogoMarkup+"<span>"+label+"</span>";};</script>
+<script>
+// Fallback agar tombol Sign Up tetap membuka layar akun walau modul Firebase gagal dimuat.
+window.gelOpenAuth = window.gelOpenAuth || function(mode="signup", required=false){
+  document.body.classList.add("gel-auth");
+  var view=document.getElementById("gelAuthView");
+  if(view) view.setAttribute("aria-hidden","false");
+  var err=document.getElementById("gelAuthError");
+  if(err) err.textContent=required?"Silakan login dulu sebelum membeli":"";
+  if(typeof window.gelSetMode === "function") window.gelSetMode(mode);
+};
+window.gelCloseAuth = window.gelCloseAuth || function(){
+  document.body.classList.remove("gel-auth");
+  var view=document.getElementById("gelAuthView");
+  if(view) view.setAttribute("aria-hidden","true");
+};
+window.gelSetMode = window.gelSetMode || function(mode="signup"){
+  var signup=mode==="signup";
+  var set=(id,val)=>{var el=document.getElementById(id);if(el)el.textContent=val;};
+  set("gelAuthTitle",signup?"Buat akun":"Sign In");
+  set("gelAuthSubtitle",signup?"Daftar untuk melanjutkan pembelian website.":"Masuk ke akun GELCHO DEV Anda.");
+  var name=document.getElementById("gelAuthName");if(name){name.style.display=signup?"block":"none";name.required=signup;}
+  set("gelAuthSubmit",signup?"Daftar":"Masuk");
+  var google=document.getElementById("gelGoogleBtn");if(google)google.innerHTML=window.gelGoogleButtonMarkup(signup?"Daftar dengan Google":"Masuk dengan Google");
+  var sw=document.getElementById("gelAuthSwitch");if(sw)sw.innerHTML=signup?"Sudah punya akun? <button type=\"button\" onclick=\"gelSetMode('signin')\">Sign In</button>":"Belum punya akun? <button type=\"button\" onclick=\"gelSetMode('signup')\">Sign Up</button>";
+};
+</script>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged,createUserWithEmailAndPassword,signInWithEmailAndPassword,updateProfile,sendEmailVerification,sendPasswordResetEmail,reload,verifyPasswordResetCode,confirmPasswordReset,applyActionCode} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+const firebaseConfig = {apiKey:"AIzaSyBfF9QAoWGF9WmCXlqnlNFprOfZjKvHOSc",authDomain:"auth.gelchodev.my.id",projectId:"gelchodevwe",storageBucket:"gelchodevwe.firebasestorage.app",messagingSenderId:"296028486186",appId:"1:296028486186:web:09f10607108fe47856e153",measurementId:"G-76F2RLJPQ0"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),provider=new GoogleAuthProvider();provider.setCustomParameters({prompt:"select_account"});
+let gelUser=null,gelMode="signup",gelRequireLogin=false,gelPendingPhoto=null;
+const $=id=>document.getElementById(id);
+function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function accountName(user){return (user?.displayName||((user?.email||'').split('@')[0])||'Pengguna').trim();}
+function initialFor(user){return (accountName(user).charAt(0)||((user?.email||'').charAt(0))||'A').toUpperCase();}
+function photoKey(user){return 'gelcho_profile_photo_'+user.uid;}
+function getSavedPhoto(user){try{return localStorage.getItem(photoKey(user))||'';}catch(e){return '';}}
+function profilePhoto(user){return getSavedPhoto(user)||user?.photoURL||'';}
+function renderAvatar(target,user,big=false){const photo=profilePhoto(user);const fallback='<span class="gel-profile-initial" style="'+(big?'width:100%;height:100%;font-size:38px;':'')+'">'+escapeHtml(initialFor(user))+'</span>';if(photo){target.innerHTML='<img src="'+escapeHtml(photo)+'" alt="Foto profil" style="width:100%;height:100%;object-fit:cover;border-radius:50%">';const img=target.querySelector('img');img.onerror=()=>{target.innerHTML=fallback;};}else target.innerHTML=fallback;}
+function updateAccountUI(user){const signup=$('gelSignUpMenu'),header=$('gelHeaderAccount'),menuAccount=$('gelMenuAccount'),menuName=$('gelMenuName'),menuEmail=$('gelMenuEmail'),trigger=$('gelProfileTrigger');if(!user){signup.style.display='flex';header.classList.remove('show');menuAccount.style.display='none';$('gelMenuEdit').style.display='none';$('gelMenuLogout').style.display='none';trigger.innerHTML='';return;}signup.style.display='none';header.classList.add('show');menuAccount.style.display='block';$('gelMenuEdit').style.display='flex';$('gelMenuLogout').style.display='flex';menuName.textContent=accountName(user);menuEmail.textContent=user.email||'';renderAvatar(trigger,user);}
+window.gelOpenAuth=(mode='signup',required=false)=>{gelRequireLogin=required;gelSetMode(mode);document.body.classList.add('gel-auth');$('gelAuthView').setAttribute('aria-hidden','false');$('gelAuthError').textContent=required?'Silakan login dulu sebelum membeli':'';};
+window.gelCloseAuth=()=>{document.body.classList.remove('gel-auth');$('gelAuthView').setAttribute('aria-hidden','true');gelRequireLogin=false;};
+window.gelSetMode=(mode)=>{gelMode=mode;const signup=mode==='signup';$('gelAuthTitle').textContent=signup?'Buat akun':'Sign In';$('gelAuthSubtitle').textContent=signup?'Daftar untuk melanjutkan pembelian website.':'Masuk ke akun GELCHO DEV Anda.';$('gelAuthName').style.display=signup?'block':'none';$('gelAuthName').required=signup;$('gelAuthPassword').autocomplete=signup?'new-password':'current-password';$('gelAuthSubmit').textContent=signup?'Daftar':'Masuk';$('gelForgotWrap').style.display=signup?'none':'block';$('gelGoogleBtn').innerHTML=window.gelGoogleButtonMarkup(signup?'Daftar dengan Google':'Masuk dengan Google');$('gelAuthSwitch').innerHTML=signup?`Sudah punya akun? <button type="button" onclick="gelSetMode('signin')">Sign In</button>`:`Belum punya akun? <button type="button" onclick="gelSetMode('signup')">Sign Up</button>`;$('gelAuthError').textContent=gelRequireLogin?'Silakan login dulu sebelum membeli':'';};
+window.gelOpenEditProfile=()=>{if(!gelUser)return;document.getElementById('menu').classList.remove('show');document.querySelector('.hamburger')?.classList.remove('active');gelPendingPhoto=null;$('gelEditName').value=gelUser.displayName||'';const preview=$('gelEditPreview');renderAvatar(preview,gelUser,true);$('gelEditProfileView').classList.add('show');$('gelEditProfileView').setAttribute('aria-hidden','false');};
+window.gelCloseEditProfile=()=>{$('gelEditProfileView').classList.remove('show');$('gelEditProfileView').setAttribute('aria-hidden','true');};
+$('gelProfileTrigger').addEventListener('click',()=>window.gelOpenEditProfile());
+$('gelEditFile').addEventListener('change',e=>{const file=e.target.files?.[0];if(!file)return;const reader=new FileReader();reader.onload=()=>{const img=new Image();img.onload=()=>{const canvas=document.createElement('canvas');const scale=Math.min(1,200/Math.max(img.width,img.height));canvas.width=Math.max(1,Math.round(img.width*scale));canvas.height=Math.max(1,Math.round(img.height*scale));canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);gelPendingPhoto=canvas.toDataURL('image/jpeg',0.78);$('gelEditPreview').innerHTML='<img src="'+gelPendingPhoto+'" alt="Foto profil" style="width:100%;height:100%;object-fit:cover;border-radius:50%">';};img.src=reader.result;};reader.readAsDataURL(file);});
+$('gelSaveProfile').addEventListener('click',async()=>{if(!gelUser)return;try{const newName=$('gelEditName').value.trim();await updateProfile(gelUser,{displayName:newName});if(gelPendingPhoto){localStorage.setItem(photoKey(gelUser),gelPendingPhoto);}gelUser=auth.currentUser;updateAccountUI(gelUser);gelCloseEditProfile();}catch(e){alert('Profil gagal disimpan: '+(e.message||e));}});
+$('gelResetProfilePhoto').addEventListener('click',()=>{if(!gelUser)return;try{localStorage.removeItem(photoKey(gelUser));}catch(e){}gelPendingPhoto=null;renderAvatar($('gelEditPreview'),gelUser,true);});
+function openLogoutConfirm(){document.getElementById('menu').classList.remove('show');document.querySelector('.hamburger')?.classList.remove('active');$('gelLogoutConfirm').classList.add('show');}
+function closeLogoutConfirm(){$('gelLogoutConfirm').classList.remove('show');}
+$('gelMenuLogout').addEventListener('click',openLogoutConfirm);
+$('gelLogoutCancel').addEventListener('click',closeLogoutConfirm);
+$('gelLogoutConfirm').addEventListener('click',e=>{if(e.target===$('gelLogoutConfirm'))closeLogoutConfirm();});
+$('gelLogoutYes').addEventListener('click',async()=>{const btn=$('gelLogoutYes');if(btn.disabled)return;btn.disabled=true;btn.textContent='Memproses...';try{await signOut(auth);closeLogoutConfirm();gelCloseEditProfile();$('gelVerifyNotice').classList.remove('show');}catch(e){alert('Gagal keluar dari akun. Coba lagi.');}finally{btn.disabled=false;btn.textContent='Ya, Keluar';}});
+const errText=e=>({
+  'auth/invalid-email':'Format email tidak valid.',
+  'auth/weak-password':'Password minimal 6 karakter.',
+  'auth/invalid-credential':'Email atau password salah.',
+  'auth/user-not-found':'Email atau password salah.',
+  'auth/wrong-password':'Email atau password salah.',
+  'auth/network-request-failed':'Koneksi internet bermasalah. Coba lagi.',
+  'auth/too-many-requests':'Terlalu banyak percobaan. Coba lagi beberapa saat.',
+  'auth/operation-not-allowed':'Metode ini belum diaktifkan. Hubungi admin.',
+  'auth/popup-blocked':'Popup Google diblokir browser. Izinkan popup lalu coba lagi.',
+  'auth/account-exists-with-different-credential':'Email ini sudah terdaftar dengan metode masuk lain.'
+}[e.code]||'Terjadi kesalahan. Silakan coba lagi.');
+$('gelAuthForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const error=$('gelAuthError');error.textContent='';
+  const email=$('gelAuthEmail').value.trim();
+  try{
+    if(gelMode==='signup'){
+      const cred=await createUserWithEmailAndPassword(auth,email,$('gelAuthPassword').value);
+      await updateProfile(cred.user,{displayName:$('gelAuthName').value.trim()});
+      await sendEmailVerification(cred.user);
+      gelCloseAuth();showLinkSentPage('verify',cred.user.email);
+    }else{
+      await signInWithEmailAndPassword(auth,email,$('gelAuthPassword').value);
+      gelCloseAuth();
+    }
+  }catch(err){
+    if(err.code==='auth/email-already-in-use'){
+      gelSetMode('signin');$('gelAuthEmail').value=email;$('gelAuthPassword').value='';
+      error.textContent='Akun sudah terdaftar, silakan masuk di sini. Kalau lupa sandi, klik Lupa sandi di bawah.';
+      return;
+    }
+    error.textContent=errText(err);
+  }
+});
+let gelGoogleBusy=false;
+$('gelGoogleBtn').addEventListener('click',async()=>{
+  const button=$('gelGoogleBtn');
+  if(gelGoogleBusy)return;
+  gelGoogleBusy=true;const previousHtml=button.innerHTML;button.disabled=true;button.setAttribute('aria-busy','true');button.innerHTML=window.gelGoogleButtonMarkup('Memproses...');
+  const modeAtClick=gelMode;
+  try{
+    await signInWithPopup(auth,provider);
+    gelCloseAuth();$('gelVerifyNotice').classList.remove('show');
+  }catch(err){
+    if(err.code!=='auth/cancelled-popup-request'&&err.code!=='auth/popup-closed-by-user')$('gelAuthError').textContent=errText(err);
+  }finally{
+    gelGoogleBusy=false;button.disabled=false;button.removeAttribute('aria-busy');
+    if(document.body.classList.contains('gel-auth'))button.innerHTML=window.gelGoogleButtonMarkup(modeAtClick==='signup'?'Daftar dengan Google':'Masuk dengan Google');
+    else button.innerHTML=previousHtml;
+  }
+});
+$('gelForgotBtn').addEventListener('click',async()=>{
+  const button=$('gelForgotBtn'),email=$('gelAuthEmail').value.trim(),error=$('gelAuthError');
+  if(button.disabled)return;
+  error.textContent='';
+  if(!email){error.textContent='Isi email kamu dulu di atas, baru klik Lupa sandi.';return;}
+  button.disabled=true;button.style.opacity='.55';button.style.cursor='default';
+  try{await sendPasswordResetEmail(auth,email);}catch(e){/* Jangan membocorkan apakah email terdaftar. */}
+  button.disabled=false;button.style.opacity='1';button.style.cursor='pointer';
+  showLinkSentPage('reset',email);
+});
+
+function showLinkSentPage(kind,email){
+  window.gelLinkKind=kind;window.gelLinkEmail=email||'';
+  document.body.classList.add('gel-action');
+  const verify=kind==='verify';
+  $('gelActionContent').innerHTML='<h2>'+(verify?'Link Verifikasi Terkirim':'Link Terkirim')+'</h2><p>'+(verify?'Kami mengirimkan link verifikasi ke email kamu. Buka Gmail kamu dan klik linknya buat bisa beli. Kalau tidak ada di kotak masuk, cek folder spam ya.':'Kami mengirimkan link reset sandi ke email kamu. Buka Gmail kamu dan klik linknya buat bikin sandi baru. Kalau tidak ada di kotak masuk, cek folder spam ya.')+'</p><div id="gelActionEmail"></div><button type="button" class="gel-action-primary" id="gelOpenGmail">Buka Gmail</button><button type="button" class="gel-action-secondary" id="gelResendAction">Kirim Ulang Link</button><div id="gelActionMessage"></div><button type="button" class="gel-action-secondary" id="gelBackAction">'+(verify?'Lanjut ke Website':'Kembali ke Halaman Masuk')+'</button>';
+  $('gelActionEmail').textContent=window.gelLinkEmail;
+  $('gelOpenGmail').addEventListener('click',openGmailApp);
+  $('gelResendAction').addEventListener('click',async()=>{const b=$('gelResendAction'),m=$('gelActionMessage');if(b.disabled)return;b.disabled=true;b.textContent='Memproses...';m.textContent='';try{if(window.gelLinkKind==='verify'){if(auth.currentUser)await sendEmailVerification(auth.currentUser);else throw new Error('no-user');}else{await sendPasswordResetEmail(auth,window.gelLinkEmail); }m.style.color='#16a34a';m.textContent='Link baru sudah dikirim, cek Gmail kamu lagi ya.';}catch(e){m.style.color='#dc2626';m.textContent='Belum bisa mengirim link. Coba lagi beberapa saat.';}finally{b.disabled=false;b.textContent='Kirim Ulang Link';}});
+  $('gelBackAction').addEventListener('click',()=>{document.body.classList.remove('gel-action');if(window.gelLinkKind==='verify'){return;}window.gelOpenAuth('signin');$('gelAuthEmail').value=window.gelLinkEmail;});
+}
+function openGmailApp(){const url='https://mail.google.com';const ua=navigator.userAgent||'';if(/Android/i.test(ua)){window.location.href='intent://mail.google.com/#Intent;scheme=https;package=com.google.android.gm;S.browser_fallback_url='+encodeURIComponent(url)+';end';}else if(/iPhone|iPad|iPod/i.test(ua)){let fallback=setTimeout(()=>{window.open(url,'_blank');},900);window.location.href='googlegmail://';window.addEventListener('blur',()=>clearTimeout(fallback),{once:true});}else{window.open(url,'_blank','noopener');}}
+async function handleFirebaseActionLink(){
+  const params=new URLSearchParams(window.location.search),mode=params.get('mode'),code=params.get('oobCode');
+  if(!mode||!code)return;
+  document.body.classList.add('gel-action');
+  const cleanUrl=window.location.pathname+(params.has('continueUrl')?'?continueUrl='+encodeURIComponent(params.get('continueUrl')):'')+window.location.hash;
+  history.replaceState({},document.title,cleanUrl);
+  const content=$('gelActionContent');
+  if(mode==='resetPassword'){
+    try{
+      const email=await verifyPasswordResetCode(auth,code);
+      content.innerHTML='<h2>Atur Sandi Baru</h2><p id="gelResetEmail"></p><input id="gelNewPassword" type="password" placeholder="Sandi Baru" autocomplete="new-password"><input id="gelRepeatPassword" type="password" placeholder="Ulangi Sandi Baru" autocomplete="new-password"><button type="button" class="gel-action-primary" id="gelSaveNewPassword">Simpan Sandi Baru</button><div id="gelActionMessage"></div>';
+      $('gelResetEmail').textContent=email;
+      $('gelSaveNewPassword').addEventListener('click',async()=>{const b=$('gelSaveNewPassword'),a=$('gelNewPassword').value,again=$('gelRepeatPassword').value,m=$('gelActionMessage');m.style.color='#dc2626';if(a!==again){m.textContent='Sandi barunya tidak sama, cek lagi ya.';return;}if(a.length<6){m.textContent='Sandi minimal 6 huruf.';return;}b.disabled=true;b.textContent='Memproses...';try{await confirmPasswordReset(auth,code,a);content.innerHTML='<h2>Sandi Berhasil Diganti</h2><p>Sandi berhasil diganti, silakan masuk pakai sandi baru kamu.</p><button type="button" class="gel-action-primary" id="gelGoSignin">Masuk Sekarang</button>';$('gelGoSignin').addEventListener('click',()=>{document.body.classList.remove('gel-action');window.gelOpenAuth('signin');$('gelAuthEmail').value=email;});}catch(e){m.textContent='Link ini sudah tidak berlaku, minta link baru dari Lupa sandi ya.';b.disabled=false;b.textContent='Simpan Sandi Baru';}}
+      );
+    }catch(e){content.innerHTML='<h2>Link Tidak Berlaku</h2><p>Link ini sudah tidak berlaku, minta link baru dari Lupa sandi ya.</p><button type="button" class="gel-action-primary" id="gelExpiredSignin">Ke Halaman Masuk</button>';$('gelExpiredSignin').addEventListener('click',()=>{document.body.classList.remove('gel-action');window.gelOpenAuth('signin');});}
+  }else if(mode==='verifyEmail'){
+    content.innerHTML='<h2>Memverifikasi email kamu...</h2><p>Mohon tunggu sebentar.</p>';
+    try{await applyActionCode(auth,code);if(auth.currentUser){await reload(auth.currentUser);gelUser=auth.currentUser;updateAccountUI(gelUser);}$('gelVerifyNotice').classList.remove('show');content.innerHTML='<h2>Email Terverifikasi</h2><p>Email kamu berhasil diverifikasi, sekarang kamu sudah bisa beli.</p><button type="button" class="gel-action-primary" id="gelBackWebsite">Kembali ke Website</button>';$('gelBackWebsite').addEventListener('click',()=>document.body.classList.remove('gel-action'));}
+    catch(e){content.innerHTML='<h2>Link Tidak Berlaku</h2><p>Link ini sudah tidak berlaku, kalau email kamu sudah terverifikasi kamu sudah bisa beli. Kalau belum, minta kirim ulang link dari website.</p><button type="button" class="gel-action-primary" id="gelBackWebsite">Kembali ke Website</button>';$('gelBackWebsite').addEventListener('click',()=>document.body.classList.remove('gel-action'));}
+  }
+}
+handleFirebaseActionLink();
+
+function showVerifyNotice(){ $('gelVerifyNotice').classList.add('show'); }
+$('gelResendVerify').addEventListener('click',async()=>{try{if(auth.currentUser&&!auth.currentUser.emailVerified){await sendEmailVerification(auth.currentUser);$('gelVerifyText').textContent='Link verifikasi sudah dikirim ulang. Cek email dan folder spam.';} }catch(e){$('gelVerifyText').textContent='Gagal mengirim ulang. Coba beberapa saat lagi.';}});
+$('gelCheckVerify').addEventListener('click',async()=>{try{if(auth.currentUser){await reload(auth.currentUser);gelUser=auth.currentUser;if(gelUser.emailVerified){$('gelVerifyNotice').classList.remove('show');updateAccountUI(gelUser);}else{$('gelVerifyText').textContent='Email belum terverifikasi. Klik link di email terlebih dahulu, lalu cek lagi.';}}}catch(e){$('gelVerifyText').textContent='Belum bisa memeriksa status email. Coba lagi.';}});
+onAuthStateChanged(auth,user=>{gelUser=user;updateAccountUI(user);if(!user){$('gelVerifyNotice').classList.remove('show');return;}if(user.emailVerified||user.providerData.some(p=>p.providerId==='google.com')){$('gelVerifyNotice').classList.remove('show');} });
+const originalBukaOrder=window.bukaOrder;window.bukaOrder=function(...args){if(!gelUser){gelOpenAuth('signin',true);return;}if(!gelUser.emailVerified&&!gelUser.providerData.some(p=>p.providerId==='google.com')){showVerifyNotice();return;}return originalBukaOrder.apply(this,args);};
 </script>
 </body>
 </html>
